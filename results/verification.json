@@ -1,0 +1,48 @@
+{
+  "model": "Segmentor_14B_02",
+  "archived_experiment": "dual_pair_replace_revision_projection",
+  "verified_on": "2026-12-02",
+  "cpu": {
+    "folds_replayed": 4,
+    "folds_refitted": 4,
+    "archived_word_gap_cuts_matched": true,
+    "archived_metrics_matched": true,
+    "works": 71,
+    "fully_annotated_sentences": 1992,
+    "reference_spans": 9286,
+    "qwen_adapter_tensor_sets_checked": 6,
+    "qwen_tokenizer_forward_and_reverse_coordinates_checked": true,
+    "new_text_parent_and_auxiliaries_checked": [
+      "partition_neural",
+      "restorer",
+      "mt5pooled",
+      "discut6"
+    ]
+  },
+  "autodl_preflight": {
+    "pinned_external_files_sha256_verified": 58,
+    "inference_imports_passed_with_cuda_disabled": true
+  },
+  "cuda_new_text_smoke": {
+    "status": "passed",
+    "device": "NVIDIA GeForce RTX 4080 SUPER",
+    "device_memory_mib": 32760,
+    "torch": "2.8.0+cu128",
+    "fold": 0,
+    "input": "examples/input.txt",
+    "input_sha256": "e77d2d3ff292bee0c0f6dd14971c0f0e21ac402a9695cb73b013cd1082322ee3",
+    "sentences": 2,
+    "cola": 4,
+    "cut_after": [
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "original_characters_recovered": true,
+    "original_word_coordinates_checked": true,
+    "original_inference_mode_restored_before_successful_rerun": true
+  }
+}

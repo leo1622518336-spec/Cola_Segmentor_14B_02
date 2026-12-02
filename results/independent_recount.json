@@ -1,0 +1,458 @@
+{
+  "passed": true,
+  "implementation": "stdlib NPZ/NPY reader and independent span counting",
+  "model_imports": false,
+  "evaluator_imports": false,
+  "works": 71,
+  "sentences": 1992,
+  "gold_spans": 9286,
+  "predicted_spans": 9313,
+  "hit_spans": 7470,
+  "exact_complete_colon_macro_f1": 0.8026782992691676,
+  "sheets": [
+    {
+      "path": "3_models/phase_12_decision/dual_pair_replace_revision_projection/fold0/predictions.npz",
+      "sha256": "00effd69539218d9cd045f76135e16bb8f43fdba2462b09a6762dd3f5ef32cef"
+    },
+    {
+      "path": "3_models/phase_12_decision/dual_pair_replace_revision_projection/fold1/predictions.npz",
+      "sha256": "6e6b25d434cb21ac3076989fc26889ba19d37aaba91b9d53e06595440484babd"
+    },
+    {
+      "path": "3_models/phase_12_decision/dual_pair_replace_revision_projection/fold2/predictions.npz",
+      "sha256": "5947bb77afb5cfe17916abe0f6a61b21e61c1a1ce720463bb4459e66e29b0272"
+    },
+    {
+      "path": "3_models/phase_12_decision/dual_pair_replace_revision_projection/fold3/predictions.npz",
+      "sha256": "f0ee66d045206c1f87eb7cc371aa710fb966192e1e2ab355316734290a90a057"
+    }
+  ],
+  "by_work": {
+    "demetrianum": {
+      "hit": 434,
+      "predicted": 543,
+      "gold": 584,
+      "sentences": 113
+    },
+    "dominica": {
+      "hit": 247,
+      "predicted": 309,
+      "gold": 329,
+      "sentences": 75
+    },
+    "donatum": {
+      "hit": 339,
+      "predicted": 423,
+      "gold": 438,
+      "sentences": 99
+    },
+    "epistula01": {
+      "hit": 15,
+      "predicted": 18,
+      "gold": 21,
+      "sentences": 3
+    },
+    "epistula02": {
+      "hit": 56,
+      "predicted": 68,
+      "gold": 72,
+      "sentences": 9
+    },
+    "epistula03": {
+      "hit": 32,
+      "predicted": 34,
+      "gold": 34,
+      "sentences": 7
+    },
+    "epistula05": {
+      "hit": 22,
+      "predicted": 26,
+      "gold": 25,
+      "sentences": 3
+    },
+    "epistula06": {
+      "hit": 45,
+      "predicted": 56,
+      "gold": 65,
+      "sentences": 11
+    },
+    "epistula07": {
+      "hit": 23,
+      "predicted": 26,
+      "gold": 27,
+      "sentences": 5
+    },
+    "epistula09": {
+      "hit": 20,
+      "predicted": 26,
+      "gold": 27,
+      "sentences": 5
+    },
+    "epistula10": {
+      "hit": 136,
+      "predicted": 158,
+      "gold": 157,
+      "sentences": 37
+    },
+    "epistula11": {
+      "hit": 112,
+      "predicted": 117,
+      "gold": 119,
+      "sentences": 22
+    },
+    "epistula12": {
+      "hit": 16,
+      "predicted": 23,
+      "gold": 22,
+      "sentences": 9
+    },
+    "epistula13": {
+      "hit": 48,
+      "predicted": 57,
+      "gold": 59,
+      "sentences": 13
+    },
+    "epistula14": {
+      "hit": 57,
+      "predicted": 67,
+      "gold": 73,
+      "sentences": 12
+    },
+    "epistula15": {
+      "hit": 44,
+      "predicted": 54,
+      "gold": 59,
+      "sentences": 14
+    },
+    "epistula16": {
+      "hit": 73,
+      "predicted": 87,
+      "gold": 86,
+      "sentences": 11
+    },
+    "epistula17": {
+      "hit": 37,
+      "predicted": 45,
+      "gold": 49,
+      "sentences": 10
+    },
+    "epistula18": {
+      "hit": 29,
+      "predicted": 33,
+      "gold": 31,
+      "sentences": 4
+    },
+    "epistula19": {
+      "hit": 26,
+      "predicted": 30,
+      "gold": 28,
+      "sentences": 4
+    },
+    "epistula20": {
+      "hit": 15,
+      "predicted": 15,
+      "gold": 15,
+      "sentences": 5
+    },
+    "epistula25": {
+      "hit": 34,
+      "predicted": 34,
+      "gold": 34,
+      "sentences": 6
+    },
+    "epistula26": {
+      "hit": 10,
+      "predicted": 12,
+      "gold": 11,
+      "sentences": 2
+    },
+    "epistula27": {
+      "hit": 26,
+      "predicted": 42,
+      "gold": 40,
+      "sentences": 5
+    },
+    "epistula28": {
+      "hit": 37,
+      "predicted": 45,
+      "gold": 45,
+      "sentences": 12
+    },
+    "epistula29": {
+      "hit": 13,
+      "predicted": 18,
+      "gold": 20,
+      "sentences": 3
+    },
+    "epistula32": {
+      "hit": 16,
+      "predicted": 19,
+      "gold": 20,
+      "sentences": 5
+    },
+    "epistula33": {
+      "hit": 27,
+      "predicted": 31,
+      "gold": 35,
+      "sentences": 8
+    },
+    "epistula34": {
+      "hit": 19,
+      "predicted": 22,
+      "gold": 22,
+      "sentences": 6
+    },
+    "epistula35": {
+      "hit": 10,
+      "predicted": 13,
+      "gold": 16,
+      "sentences": 5
+    },
+    "epistula37": {
+      "hit": 52,
+      "predicted": 74,
+      "gold": 66,
+      "sentences": 18
+    },
+    "epistula38": {
+      "hit": 61,
+      "predicted": 83,
+      "gold": 81,
+      "sentences": 12
+    },
+    "epistula39": {
+      "hit": 80,
+      "predicted": 107,
+      "gold": 106,
+      "sentences": 23
+    },
+    "epistula40": {
+      "hit": 13,
+      "predicted": 14,
+      "gold": 16,
+      "sentences": 4
+    },
+    "epistula41": {
+      "hit": 7,
+      "predicted": 11,
+      "gold": 9,
+      "sentences": 3
+    },
+    "epistula43": {
+      "hit": 51,
+      "predicted": 63,
+      "gold": 64,
+      "sentences": 17
+    },
+    "epistula44": {
+      "hit": 11,
+      "predicted": 17,
+      "gold": 14,
+      "sentences": 3
+    },
+    "epistula45": {
+      "hit": 48,
+      "predicted": 74,
+      "gold": 69,
+      "sentences": 10
+    },
+    "epistula46": {
+      "hit": 9,
+      "predicted": 12,
+      "gold": 12,
+      "sentences": 2
+    },
+    "epistula47": {
+      "hit": 14,
+      "predicted": 16,
+      "gold": 18,
+      "sentences": 4
+    },
+    "epistula48": {
+      "hit": 8,
+      "predicted": 10,
+      "gold": 12,
+      "sentences": 4
+    },
+    "epistula51": {
+      "hit": 20,
+      "predicted": 25,
+      "gold": 27,
+      "sentences": 5
+    },
+    "epistula52": {
+      "hit": 64,
+      "predicted": 76,
+      "gold": 71,
+      "sentences": 17
+    },
+    "epistula54": {
+      "hit": 50,
+      "predicted": 55,
+      "gold": 57,
+      "sentences": 13
+    },
+    "epistula55": {
+      "hit": 303,
+      "predicted": 386,
+      "gold": 393,
+      "sentences": 58
+    },
+    "epistula56": {
+      "hit": 17,
+      "predicted": 22,
+      "gold": 22,
+      "sentences": 2
+    },
+    "epistula58": {
+      "hit": 178,
+      "predicted": 213,
+      "gold": 212,
+      "sentences": 44
+    },
+    "epistula59": {
+      "hit": 230,
+      "predicted": 278,
+      "gold": 280,
+      "sentences": 66
+    },
+    "epistula60": {
+      "hit": 80,
+      "predicted": 93,
+      "gold": 91,
+      "sentences": 19
+    },
+    "epistula61": {
+      "hit": 15,
+      "predicted": 21,
+      "gold": 18,
+      "sentences": 3
+    },
+    "epistula62": {
+      "hit": 29,
+      "predicted": 36,
+      "gold": 33,
+      "sentences": 5
+    },
+    "epistula63": {
+      "hit": 133,
+      "predicted": 176,
+      "gold": 171,
+      "sentences": 36
+    },
+    "epistula65": {
+      "hit": 38,
+      "predicted": 45,
+      "gold": 41,
+      "sentences": 6
+    },
+    "epistula66": {
+      "hit": 85,
+      "predicted": 111,
+      "gold": 105,
+      "sentences": 19
+    },
+    "epistula68": {
+      "hit": 26,
+      "predicted": 31,
+      "gold": 30,
+      "sentences": 5
+    },
+    "epistula69": {
+      "hit": 150,
+      "predicted": 192,
+      "gold": 183,
+      "sentences": 35
+    },
+    "epistula71": {
+      "hit": 61,
+      "predicted": 80,
+      "gold": 77,
+      "sentences": 11
+    },
+    "epistula73": {
+      "hit": 280,
+      "predicted": 362,
+      "gold": 344,
+      "sentences": 72
+    },
+    "epistula74": {
+      "hit": 121,
+      "predicted": 158,
+      "gold": 146,
+      "sentences": 31
+    },
+    "epistula76": {
+      "hit": 81,
+      "predicted": 95,
+      "gold": 94,
+      "sentences": 18
+    },
+    "epistula80": {
+      "hit": 19,
+      "predicted": 36,
+      "gold": 33,
+      "sentences": 6
+    },
+    "epistula81": {
+      "hit": 26,
+      "predicted": 34,
+      "gold": 30,
+      "sentences": 5
+    },
+    "fortunatum": {
+      "hit": 132,
+      "predicted": 235,
+      "gold": 187,
+      "sentences": 51
+    },
+    "habitu": {
+      "hit": 486,
+      "predicted": 570,
+      "gold": 555,
+      "sentences": 114
+    },
+    "lapsis": {
+      "hit": 541,
+      "predicted": 661,
+      "gold": 672,
+      "sentences": 163
+    },
+    "mortalitate": {
+      "hit": 307,
+      "predicted": 366,
+      "gold": 367,
+      "sentences": 77
+    },
+    "opere": {
+      "hit": 375,
+      "predicted": 428,
+      "gold": 445,
+      "sentences": 92
+    },
+    "patientiae": {
+      "hit": 291,
+      "predicted": 347,
+      "gold": 361,
+      "sentences": 74
+    },
+    "quirinum": {
+      "hit": 244,
+      "predicted": 389,
+      "gold": 346,
+      "sentences": 139
+    },
+    "unitate": {
+      "hit": 360,
+      "predicted": 454,
+      "gold": 447,
+      "sentences": 97
+    },
+    "zelo": {
+      "hit": 356,
+      "predicted": 406,
+      "gold": 418,
+      "sentences": 86
+    }
+  }
+}

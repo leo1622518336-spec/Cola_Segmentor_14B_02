@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+checkpoints/** -text
+results/** -text
+config/** -text
+data/runtime/** -text
+src/legacy/** -text

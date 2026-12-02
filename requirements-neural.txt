@@ -1,0 +1,13 @@
+-r requirements.txt
+transformers==4.57.3
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub>=0.34,<1
+sentencepiece==0.2.1
+stanza==1.14.0
+scikit-learn==1.7.2
+catboost==1.2.10
+ufal.udpipe==1.4.0.1
+filelock>=3.18
+requests>=2.32
+protobuf>=5

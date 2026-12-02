@@ -1,0 +1,26 @@
+{
+  "repo": "poyum/test_discut",
+  "revision": "dfe6c00d8f7322bc1deb2e58ffe21bfc63f1094f",
+  "files": {
+    "config.json": {
+      "size": 887,
+      "sha256": "a253066f58dff3786185f3c3265c10328f0814e2c86decf7a5ada2a8089c38c7"
+    },
+    "model.safetensors": {
+      "size": 2235420048,
+      "sha256": "87cf8e1e5d4a7e4ed1f5d1833753267f808185322609e6d31c4ab88b948c05ae"
+    },
+    "special_tokens_map.json": {
+      "size": 964,
+      "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835"
+    },
+    "tokenizer.json": {
+      "size": 17082734,
+      "sha256": "3a56def25aa40facc030ea8b0b87f3688e4b3c39eb8b45d5702b3a1300fe2a20"
+    },
+    "tokenizer_config.json": {
+      "size": 1206,
+      "sha256": "c2b33227de42460379637203b13d00e9ca523b2c258bb5b04442bed317c5133b"
+    }
+  }
+}

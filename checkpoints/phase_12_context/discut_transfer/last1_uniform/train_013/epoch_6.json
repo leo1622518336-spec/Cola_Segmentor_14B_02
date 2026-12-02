@@ -1,0 +1,23 @@
+{
+  "train": "013",
+  "variant": "last1_uniform",
+  "epoch": 6,
+  "weights_sha256": "576113fd443ae541b06175a13b8ce88b58175bdebbbb1514c4337228e4cc414f",
+  "resume_sha256": "06ebe191aa0f543396a5d1a0b407f0795ad21f1b6a9b286eea67a619223c92e2",
+  "scope_sha256": "11f0a9aab8448e25af69a33c75a497b2372596fcd61e4cd2167450bc8d11ab64",
+  "mean_loss": 0.16758602143481102,
+  "batches": 328,
+  "seconds": 14.454377986490726,
+  "trainable_parameters": 34818,
+  "parameter_changes": {
+    "layers.2.attention.self.query.lora_a": 8192,
+    "layers.2.attention.self.query.lora_b": 8192,
+    "layers.2.attention.self.value.lora_a": 8192,
+    "layers.2.attention.self.value.lora_b": 8192,
+    "classifier.weight": 2048,
+    "classifier.bias": 2
+  },
+  "device": "cuda",
+  "training_precision": "bfloat16",
+  "peak_gpu_gib": 1.9884114265441895
+}

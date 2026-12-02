@@ -1,0 +1,162 @@
+{
+  "edition": "Diplomatic Latin transcription of Cambridge University Library Nn.2.41 by IGNTP",
+  "source": "https://github.com/itsee-birmingham/codex-bezae/tree/e8178f122418ec215ab402b74ddf14b8f763f083",
+  "interpretation": "https://www.cambridge.org/core/books/abs/codex-bezae/senselines/4D554072760B582E4AEEBEB9793BDB3E",
+  "xml_sha256": "3c7958a7ebfa5f8ee36a9b478dc6a7afd08acceec54c4ac2fd9391fb96d1ebdf",
+  "license": "CC BY-NC-SA 3.0",
+  "phases": {
+    "Matthew": "train",
+    "Mark": "train",
+    "Luke": "train",
+    "John": "validation",
+    "Acts": "test"
+  },
+  "classes": [
+    "no written line break",
+    "written line",
+    "hanging written line"
+  ],
+  "coverage": {
+    "Matthew": {
+      "text_blocks": 270,
+      "blocks": 232,
+      "words": 12498,
+      "gaps": 12266,
+      "lines": 2427,
+      "hanging_lines": 379,
+      "excluded_shared_with_cyprian": 37,
+      "excluded_shared_with_reserved_books": 1
+    },
+    "John": {
+      "text_blocks": 231,
+      "excluded_shared_with_cyprian": 23,
+      "blocks": 208,
+      "words": 11347,
+      "gaps": 11139,
+      "lines": 1916,
+      "hanging_lines": 109
+    },
+    "Luke": {
+      "text_blocks": 324,
+      "blocks": 310,
+      "words": 16866,
+      "gaps": 16556,
+      "lines": 3127,
+      "hanging_lines": 104,
+      "excluded_shared_with_cyprian": 14
+    },
+    "Mark": {
+      "text_blocks": 189,
+      "excluded_shared_with_cyprian": 7,
+      "blocks": 182,
+      "words": 9763,
+      "gaps": 9581,
+      "lines": 1883,
+      "hanging_lines": 119
+    },
+    "Acts": {
+      "text_blocks": 228,
+      "blocks": 221,
+      "words": 12198,
+      "gaps": 11977,
+      "lines": 2490,
+      "hanging_lines": 162,
+      "excluded_shared_with_cyprian": 7
+    }
+  },
+  "exclusion": "Entire external blocks sharing eight consecutive normalised words with any native work; training also excludes overlaps with both reserved biblical books",
+  "initialization": "00ad5caa9890dfde708317223c28f9fb677392b43fd9966beeaca24d072afa67",
+  "seed": 120188,
+  "selected_epoch": 6,
+  "validation_history": [
+    {
+      "epoch": 1,
+      "negative_log_likelihood": 0.4353453516960144,
+      "ap": 0.3678218227927417
+    },
+    {
+      "epoch": 2,
+      "negative_log_likelihood": 0.4272739291191101,
+      "ap": 0.37737867791157276
+    },
+    {
+      "epoch": 3,
+      "negative_log_likelihood": 0.4221359193325043,
+      "ap": 0.3873912279390157
+    },
+    {
+      "epoch": 4,
+      "negative_log_likelihood": 0.4206129014492035,
+      "ap": 0.3913399617323361
+    },
+    {
+      "epoch": 5,
+      "negative_log_likelihood": 0.4212639331817627,
+      "ap": 0.39441740747650766
+    },
+    {
+      "epoch": 6,
+      "negative_log_likelihood": 0.4183945655822754,
+      "ap": 0.39651090057890104
+    },
+    {
+      "epoch": 7,
+      "negative_log_likelihood": 0.41965392231941223,
+      "ap": 0.39792477360499273
+    },
+    {
+      "epoch": 8,
+      "negative_log_likelihood": 0.4199118912220001,
+      "ap": 0.3998537621584686
+    },
+    {
+      "epoch": 9,
+      "negative_log_likelihood": 0.4223191440105438,
+      "ap": 0.40039468605765366
+    }
+  ],
+  "separate_acts": {
+    "gaps": 11977,
+    "nll": 0.37081649899482727,
+    "accuracy": 0.8305084745762712,
+    "confusion": [
+      [
+        9347,
+        139,
+        1
+      ],
+      [
+        1716,
+        576,
+        36
+      ],
+      [
+        78,
+        60,
+        24
+      ]
+    ],
+    "classes": [
+      {
+        "name": "join",
+        "support": 9487,
+        "argmax_f1": 0.9062439402753539,
+        "average_precision": 0.9722011812706577
+      },
+      {
+        "name": "comma",
+        "support": 2328,
+        "argmax_f1": 0.37125362552368674,
+        "average_precision": 0.6294341877716704
+      },
+      {
+        "name": "strong",
+        "support": 162,
+        "argmax_f1": 0.21524663677130046,
+        "average_precision": 0.2219057346271995
+      }
+    ],
+    "ap_any_manuscript_line": 0.7175432460024067
+  },
+  "weights": "b1a722d5e18d44055cd5b7516d51189345b0bbc68184937f22512483b87102af"
+}

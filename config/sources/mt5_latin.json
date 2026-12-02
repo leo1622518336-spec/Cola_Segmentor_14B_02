@@ -1,0 +1,30 @@
+{
+  "repo": "mschonhardt/mt5-latin-punctuator-large",
+  "revision": "6ae1fb5182c9a9406f4d5a1c40356cdb0419763d",
+  "files": {
+    "generation_config.json": {
+      "size": 152,
+      "sha256": "5fe8c84dbc070efe464cd080ef062fa6768c9f0be5da78fe7d0f49c4c4821de8"
+    },
+    "special_tokens_map.json": {
+      "size": 416,
+      "sha256": "80f4c6c5cf3867d7669ff8aa8f6aebb8a7499322e62d7faae06262d6014edd61"
+    },
+    "config.json": {
+      "size": 784,
+      "sha256": "88c30fda19f848940b6644ce1d5aea7644f620ec845b628838be84ef6afbec9c"
+    },
+    "tokenizer_config.json": {
+      "size": 892,
+      "sha256": "e0e0bcf80193a9d8c0b24f54db22f4eb70c9b013586c22910782582016a29e5a"
+    },
+    "spiece.model": {
+      "size": 4309802,
+      "sha256": "ef78f86560d809067d12bac6c09f19a462cb3af3f54d2b8acbba26e1433125d6"
+    },
+    "model.safetensors": {
+      "size": 4918393736,
+      "sha256": "b705a9a1866adee4c6cfb64188963ce71d95beca0efed65dc0d0b4188e1f61fa"
+    }
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "plan": "668636aabc58eee9b98c00fc4c1fe706fc5c7ed8162831a50effee41191cf06c",
+  "corpus": "fcf3ddb35e22abc137c73c762fd52499cbd00aadf1641084b15bda6d30e15aa7",
+  "vocabulary": "12d4cf3f148649483d3ea5de2e0bd471f2e549f3b62d8dd815edb7bb3b53f221",
+  "weights": "00ad5caa9890dfde708317223c28f9fb677392b43fd9966beeaca24d072afa67",
+  "source_code": "b2610604c1ee6464aad7452aff0abc640dfb2f01271bf330472d8989550ff0dc",
+  "training_class_counts": [
+    1491255,
+    191579,
+    97579
+  ],
+  "external_validation": {
+    "gaps": 157615,
+    "nll": 0.25205257534980774,
+    "accuracy": 0.9053960600196682,
+    "confusion": [
+      [
+        130040,
+        4548,
+        709
+      ],
+      [
+        5101,
+        9334,
+        1154
+      ],
+      [
+        1872,
+        1527,
+        3330
+      ]
+    ],
+    "classes": [
+      {
+        "name": "join",
+        "support": 135297,
+        "argmax_f1": 0.9550879512320517,
+        "average_precision": 0.9894371330783356
+      },
+      {
+        "name": "comma",
+        "support": 15589,
+        "argmax_f1": 0.6022324020904575,
+        "average_precision": 0.6254029575240038
+      },
+      {
+        "name": "strong",
+        "support": 6729,
+        "argmax_f1": 0.5586311021640664,
+        "average_precision": 0.6078356050116093
+      }
+    ]
+  },
+  "per_external_author": {
+    "stoa0171": {
+      "gaps": 92286,
+      "nll": 0.23076868057250977,
+      "accuracy": 0.9110807706477689,
+      "confusion": [
+        [
+          77415,
+          2908,
+          398
+        ],
+        [
+          2690,
+          5273,
+          617
+        ],
+        [
+          742,
+          851,
+          1392
+        ]
+      ],
+      "classes": [
+        {
+          "name": "join",
+          "support": 80721,
+          "argmax_f1": 0.9582961972667855,
+          "average_precision": 0.9920139385704854
+        },
+        {
+          "name": "comma",
+          "support": 8580,
+          "argmax_f1": 0.5987962752668635,
+          "average_precision": 0.6028779463904088
+        },
+        {
+          "name": "strong",
+          "support": 2985,
+          "argmax_f1": 0.516320474777448,
+          "average_precision": 0.5579575074566722
+        }
+      ]
+    },
+    "stoa0249a": {
+      "gaps": 65329,
+      "nll": 0.2821189761161804,
+      "accuracy": 0.8973656415986775,
+      "confusion": [
+        [
+          52625,
+          1640,
+          311
+        ],
+        [
+          2411,
+          4061,
+          537
+        ],
+        [
+          1130,
+          676,
+          1938
+        ]
+      ],
+      "classes": [
+        {
+          "name": "join",
+          "support": 54576,
+          "argmax_f1": 0.9504072528941142,
+          "average_precision": 0.9854404426249472
+        },
+        {
+          "name": "comma",
+          "support": 7009,
+          "argmax_f1": 0.6067533243687435,
+          "average_precision": 0.6581271091904464
+        },
+        {
+          "name": "strong",
+          "support": 3744,
+          "argmax_f1": 0.5935681470137826,
+          "average_precision": 0.6503300353523125
+        }
+      ]
+    }
+  },
+  "selected_epoch": 5,
+  "constant_prior_validation_nll": 0.49659923490977514,
+  "history": [
+    {
+      "epoch": 1,
+      "train_nll": 0.3649658119451724,
+      "external_validation": {
+        "gaps": 157615,
+        "nll": 0.2819458842277527,
+        "accuracy": 0.8969894997303556,
+        "confusion": [
+          [
+            130613,
+            4207,
+            477
+          ],
+          [
+            6657,
+            8123,
+            809
+          ],
+          [
+            2621,
+            1465,
+            2643
+          ]
+        ],
+        "classes": [
+          {
+            "name": "join",
+            "support": 135297,
+            "argmax_f1": 0.9492637760367458,
+            "average_precision": 0.9858915793190671
+          },
+          {
+            "name": "comma",
+            "support": 15589,
+            "argmax_f1": 0.552885924312551,
+            "average_precision": 0.5669251584669988
+          },
+          {
+            "name": "strong",
+            "support": 6729,
+            "argmax_f1": 0.4959654719459561,
+            "average_precision": 0.5503543670478961
+          }
+        ]
+      },
+      "seconds": 634.8130000000019
+    },
+    {
+      "epoch": 2,
+      "train_nll": 0.2996228219531089,
+      "external_validation": {
+        "gaps": 157615,
+        "nll": 0.2695220708847046,
+        "accuracy": 0.9002886781080481,
+        "confusion": [
+          [
+            129709,
+            5018,
+            570
+          ],
+          [
+            5338,
+            9290,
+            961
+          ],
+          [
+            2117,
+            1712,
+            2900
+          ]
+        ],
+        "classes": [
+          {
+            "name": "join",
+            "support": 135297,
+            "argmax_f1": 0.9521289285439017,
+            "average_precision": 0.9880474870285302
+          },
+          {
+            "name": "comma",
+            "support": 15589,
+            "argmax_f1": 0.587807270081306,
+            "average_precision": 0.5957155632726757
+          },
+          {
+            "name": "strong",
+            "support": 6729,
+            "argmax_f1": 0.5197132616487455,
+            "average_precision": 0.5797582726193505
+          }
+        ]
+      },
+      "seconds": 1251.25
+    },
+    {
+      "epoch": 3,
+      "train_nll": 0.280880301944391,
+      "external_validation": {
+        "gaps": 157615,
+        "nll": 0.25797510147094727,
+        "accuracy": 0.9038987406021001,
+        "confusion": [
+          [
+            129848,
+            4918,
+            531
+          ],
+          [
+            5080,
+            9608,
+            901
+          ],
+          [
+            2021,
+            1696,
+            3012
+          ]
+        ],
+        "classes": [
+          {
+            "name": "join",
+            "support": 135297,
+            "argmax_f1": 0.9539019857041059,
+            "average_precision": 0.9888850431572107
+          },
+          {
+            "name": "comma",
+            "support": 15589,
+            "argmax_f1": 0.6040677752978529,
+            "average_precision": 0.6124259601412744
+          },
+          {
+            "name": "strong",
+            "support": 6729,
+            "argmax_f1": 0.5391568960887855,
+            "average_precision": 0.5953980201085387
+          }
+        ]
+      },
+      "seconds": 1852.8910000000033
+    },
+    {
+      "epoch": 4,
+      "train_nll": 0.268747075060478,
+      "external_validation": {
+        "gaps": 157615,
+        "nll": 0.25362929701805115,
+        "accuracy": 0.9047552580655395,
+        "confusion": [
+          [
+            130018,
+            4643,
+            636
+          ],
+          [
+            5152,
+            9425,
+            1012
+          ],
+          [
+            1916,
+            1653,
+            3160
+          ]
+        ],
+        "classes": [
+          {
+            "name": "join",
+            "support": 135297,
+            "argmax_f1": 0.9546704456592372,
+            "average_precision": 0.9893801575508643
+          },
+          {
+            "name": "comma",
+            "support": 15589,
+            "argmax_f1": 0.6020440753752795,
+            "average_precision": 0.6195492194685448
+          },
+          {
+            "name": "strong",
+            "support": 6729,
+            "argmax_f1": 0.5478027216780792,
+            "average_precision": 0.6052449503809139
+          }
+        ]
+      },
+      "seconds": 2331.7189999999973
+    },
+    {
+      "epoch": 5,
+      "train_nll": 0.25949487258933573,
+      "external_validation": {
+        "gaps": 157615,
+        "nll": 0.25205257534980774,
+        "accuracy": 0.9053960600196682,
+        "confusion": [
+          [
+            130040,
+            4548,
+            709
+          ],
+          [
+            5101,
+            9334,
+            1154
+          ],
+          [
+            1872,
+            1527,
+            3330
+          ]
+        ],
+        "classes": [
+          {
+            "name": "join",
+            "support": 135297,
+            "argmax_f1": 0.9550879512320517,
+            "average_precision": 0.9894371330783356
+          },
+          {
+            "name": "comma",
+            "support": 15589,
+            "argmax_f1": 0.6022324020904575,
+            "average_precision": 0.6254029575240038
+          },
+          {
+            "name": "strong",
+            "support": 6729,
+            "argmax_f1": 0.5586311021640664,
+            "average_precision": 0.6078356050116093
+          }
+        ]
+      },
+      "seconds": 2550.313000000002
+    }
+  ],
+  "vocabulary_size": 40000,
+  "parameter_count": 1833234,
+  "seconds": 2556.5469999999987
+}

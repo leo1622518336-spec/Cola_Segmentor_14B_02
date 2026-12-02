@@ -1,0 +1,4 @@
+{
+  "mode": "partition",
+  "parent": "ordered_posterior"
+}

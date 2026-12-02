@@ -1,0 +1,18 @@
+{
+  "group": "02",
+  "source": "ab37b48838aec8fa72a3f59cc2dc02ffe26080488672f756cba324bdaddf2a04",
+  "epochs": 3,
+  "loss": [
+    0.17232987920813117,
+    0.1070996519036086,
+    0.06445518657615308
+  ],
+  "sentences": 1891,
+  "groups_used": [
+    0,
+    2
+  ],
+  "weights": "e0fd0fb4b71d2471cdde62128bbf5cd13cd067f7702ffb360977bcb40c7654b3",
+  "training_sentence_ids_sha256": "dbe3719fcf66c62ab06aa3cdc886b31705d84c20647c12519a3989070c7fce2d",
+  "original_training_receipt_sha256": "3cd44d6494c1fcf47d6b96627ab5fa424886f45c098ba81ac2a87ad6460023fc"
+}

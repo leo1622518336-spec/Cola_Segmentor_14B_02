@@ -1,0 +1,35 @@
+{
+  "mode": "partition",
+  "parent": "ordered_posterior",
+  "groups": [
+    1,
+    2,
+    3
+  ],
+  "epoch": 3,
+  "cost": 0.4,
+  "cost_curve": [
+    0.7991914739340423,
+    0.8010658727756911,
+    0.805853279947571,
+    0.806876862366605,
+    0.8061260058911606,
+    0.8026618311880764,
+    0.7955026726115205
+  ],
+  "center": 0.55,
+  "network": "phase_12_context/multiencoder_spans/train_123/epoch_3.pt",
+  "network_sha256": "2722a8ca4c060901e766b982f0e01e310082711f93b59377ec8f5762118b49b3",
+  "neural_choice_sha256": "11fe44f791b190c29d1b4d1b82dba96f1f0b67dd8fbbdf3fc26939987531676c",
+  "tree": "phase_12_decision/partition_neural/fold0/probability.pkl",
+  "tree_sha256": "6b4533be5ef0ea274d3fa11a2fdd326a2a0ed5b1d81256d4d11d69c885ba5ca7",
+  "parent_sha256": "34f41e9ecc999d60646c742abfe13566f4e54a12ff140dd62303e9cd8579e5bd",
+  "inner_neural": {
+    "1": "587630b070a1e18880d58d886ce31a5dc274ade5970d44fc0b9a97889b6f8e47",
+    "2": "03c26febfea4f64f4e67da57636a8f6e1e5407b80a0769e5e899b12a567e534c",
+    "3": "a43d9e863d05a1598a841561365162676cf8fcbb90a3ae9c4f44962242be8dd3"
+  },
+  "sampled": 89736,
+  "positives": 10735,
+  "effective_sum": 1083175.9090909092
+}

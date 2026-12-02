@@ -1,0 +1,123 @@
+{
+  "edition": "Migne, Patrologia Latina, 1844",
+  "transcriptions": "Latin Wikisource / Corpus Corporum",
+  "sources": [
+    {
+      "title": "Epistolae_1_(Cyprianus_Carthaginensis)",
+      "url": "https://la.wikisource.org/wiki/Epistolae_1_(Cyprianus_Carthaginensis)",
+      "revision": "256340",
+      "sha256": "f87088cd6c9cdd64985046fccdc994405f32f8583569a816bd9f01da96ef7d33",
+      "file": "Epistolae_1_(Cyprianus_Carthaginensis).html",
+      "history": "https://la.wikisource.org/w/index.php?title=Epistolae_1_(Cyprianus_Carthaginensis)&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=256340"
+    },
+    {
+      "title": "Epistolae_2_(Cyprianus_Carthaginensis)",
+      "url": "https://la.wikisource.org/wiki/Epistolae_2_(Cyprianus_Carthaginensis)",
+      "revision": "256336",
+      "sha256": "029c0a058b9b3141581e6fcc6f733d9c36a0e94cb3507c2dfa83ca2b18fa5cfe",
+      "file": "Epistolae_2_(Cyprianus_Carthaginensis).html",
+      "history": "https://la.wikisource.org/w/index.php?title=Epistolae_2_(Cyprianus_Carthaginensis)&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=256336"
+    },
+    {
+      "title": "Epistola_(Cyprianus_Carthaginensis)",
+      "url": "https://la.wikisource.org/wiki/Epistola_(Cyprianus_Carthaginensis)",
+      "revision": "256504",
+      "sha256": "3eb4571b6238831faa48e0cb19870e9287ae98afbf9c1835d7e5e4a4f2b6abe8",
+      "file": "Epistola_(Cyprianus_Carthaginensis).html",
+      "history": "https://la.wikisource.org/w/index.php?title=Epistola_(Cyprianus_Carthaginensis)&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=256504"
+    },
+    {
+      "title": "De_habitu_virginum",
+      "url": "https://la.wikisource.org/wiki/De_habitu_virginum",
+      "revision": "229332",
+      "sha256": "b7e3cd613fb34bf44dd270111839dc0c6a29a1c76dedb15d58a9887273fcd349",
+      "file": "De_habitu_virginum.html",
+      "history": "https://la.wikisource.org/w/index.php?title=De_habitu_virginum&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229332"
+    },
+    {
+      "title": "De_lapsis",
+      "url": "https://la.wikisource.org/wiki/De_lapsis",
+      "revision": "229333",
+      "sha256": "aa6b32e3bff934cd587b9708efd0741d24f4f27d0cb8cdab58c749399dfadf7e",
+      "file": "De_lapsis.html",
+      "history": "https://la.wikisource.org/w/index.php?title=De_lapsis&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229333"
+    },
+    {
+      "title": "De_unitate_ecclesiae",
+      "url": "https://la.wikisource.org/wiki/De_unitate_ecclesiae",
+      "revision": "229334",
+      "sha256": "c5ee9f99b4e19fad3e61b378fb5e6244873af50ed20499b68bdded89844face4",
+      "file": "De_unitate_ecclesiae.html",
+      "history": "https://la.wikisource.org/w/index.php?title=De_unitate_ecclesiae&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229334"
+    },
+    {
+      "title": "De_oratione_dominica",
+      "url": "https://la.wikisource.org/wiki/De_oratione_dominica",
+      "revision": "229335",
+      "sha256": "8d18d93ceec7dde8af9edc7a2e7d349509a63500a03ef7107685c4a4b25b8624",
+      "file": "De_oratione_dominica.html",
+      "history": "https://la.wikisource.org/w/index.php?title=De_oratione_dominica&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229335"
+    },
+    {
+      "title": "Ad_Demetrianum",
+      "url": "https://la.wikisource.org/wiki/Ad_Demetrianum",
+      "revision": "229336",
+      "sha256": "9523ff8697f7c0b9211cfd0395e8bf0fcb6f4f5f5d523ad3d2b61aa670086359",
+      "file": "Ad_Demetrianum.html",
+      "history": "https://la.wikisource.org/w/index.php?title=Ad_Demetrianum&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229336"
+    },
+    {
+      "title": "De_mortalitate_(Cyprianus_Carthaginensis)",
+      "url": "https://la.wikisource.org/wiki/De_mortalitate_(Cyprianus_Carthaginensis)",
+      "revision": "229338",
+      "sha256": "e046b6c4463b8b41f16ef05d650530dba01ed169f7e22784c5ffaea519c7ea85",
+      "file": "De_mortalitate_(Cyprianus_Carthaginensis).html",
+      "history": "https://la.wikisource.org/w/index.php?title=De_mortalitate_(Cyprianus_Carthaginensis)&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229338"
+    },
+    {
+      "title": "De_opere_et_eleemosynis",
+      "url": "https://la.wikisource.org/wiki/De_opere_et_eleemosynis",
+      "revision": "229339",
+      "sha256": "68ca79510faf4bf3d0e5c7f150ceb0876b2e0683a885c2c519d9e88c6806af99",
+      "file": "De_opere_et_eleemosynis.html",
+      "history": "https://la.wikisource.org/w/index.php?title=De_opere_et_eleemosynis&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229339"
+    },
+    {
+      "title": "De_bono_patientiae",
+      "url": "https://la.wikisource.org/wiki/De_bono_patientiae",
+      "revision": "229340",
+      "sha256": "df9296461c7702ee6f045eab4a9ee5782231538f8f174641ca18e4333e93c24d",
+      "file": "De_bono_patientiae.html",
+      "history": "https://la.wikisource.org/w/index.php?title=De_bono_patientiae&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229340"
+    },
+    {
+      "title": "De_zelo_et_livore",
+      "url": "https://la.wikisource.org/wiki/De_zelo_et_livore",
+      "revision": "229341",
+      "sha256": "c8dbe523eb9def3647260cadedc35a1ff802c65c93610ed54990a98f14c1dbdb",
+      "file": "De_zelo_et_livore.html",
+      "history": "https://la.wikisource.org/w/index.php?title=De_zelo_et_livore&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229341"
+    },
+    {
+      "title": "Epistola_de_exhortatione_martyrii",
+      "url": "https://la.wikisource.org/wiki/Epistola_de_exhortatione_martyrii",
+      "revision": "229342",
+      "sha256": "e33fa0387bcb9639ad75de7698858c218d8e9f6fce231e200c474e826b800a43",
+      "file": "Epistola_de_exhortatione_martyrii.html",
+      "history": "https://la.wikisource.org/w/index.php?title=Epistola_de_exhortatione_martyrii&action=history",
+      "permalink": "https://la.wikisource.org/w/index.php?oldid=229342"
+    }
+  ]
+}

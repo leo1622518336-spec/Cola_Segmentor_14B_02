@@ -1,0 +1,46 @@
+{
+  "folds": [
+    0,
+    2,
+    3
+  ],
+  "gaps": 53580,
+  "positives": 10990,
+  "base_families": [
+    "latin_migne",
+    "quantity_migne",
+    "phil_migne",
+    "lamb_migne",
+    "grammar"
+  ],
+  "settings": {
+    "iterations": 280,
+    "depth": 6,
+    "learning_rate": 0.075,
+    "l2_leaf_reg": 8.0,
+    "border_count": 32,
+    "one_hot_max_size": 12,
+    "max_ctr_complexity": 1,
+    "random_seed": 71291,
+    "allow_writing_files": false,
+    "verbose": false,
+    "loss_function": "Logloss",
+    "thread_count": 2
+  },
+  "sha256": "0b8039d9a3ab19d421f41a950ca0f244d5a8d1e8fb4317f8caa4ba93cc602932",
+  "inner_folds": {
+    "0": [
+      2,
+      3
+    ],
+    "2": [
+      0,
+      3
+    ],
+    "3": [
+      0,
+      2
+    ]
+  },
+  "features": "9c8d1256a4fa066a574fc21f197fb56c75ea0e0a3fe28b9fd0368c91362056c5"
+}

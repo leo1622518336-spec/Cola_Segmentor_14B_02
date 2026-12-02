@@ -1,0 +1,35 @@
+{
+  "groups": [
+    2
+  ],
+  "weights": "10fae1053f4f33cd3885603479cfed1180c178fce6a60bc58d1a0fa2fd9f0045",
+  "source": "6349b629d89d2634a4794f360db0aa6ff0254e67f1b80fb6cfdae642e38a49ff",
+  "loss": [
+    0.2615881854756162,
+    0.1688756684694344,
+    0.13698481395374124
+  ],
+  "known": 15172,
+  "training_works": [
+    "donatum",
+    "epistula03",
+    "epistula09",
+    "epistula13",
+    "epistula17",
+    "epistula25",
+    "epistula29",
+    "epistula35",
+    "epistula40",
+    "epistula45",
+    "epistula51",
+    "epistula56",
+    "epistula61",
+    "epistula66",
+    "epistula73",
+    "epistula81",
+    "quirinum",
+    "unitate"
+  ],
+  "sentences": 800,
+  "epochs": 3
+}

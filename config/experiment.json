@@ -1,0 +1,108 @@
+{
+  "scope": [
+    71,
+    1992,
+    9286
+  ],
+  "axis_sha256": "aec0cd6577f5868ae127f58fc0074bcdc794c1ef016ab79aead90af7605e2748",
+  "answers_sha256": "fa91daaaab75ef8a0455d584014af0d5f9afbb3dec45f2fa63e7dac95294d9b3",
+  "baseline": "pooled_discut_replace_edu",
+  "sources": [
+    "dual_pair_mean",
+    "restorer",
+    "mt5pooled",
+    "discut6"
+  ],
+  "replaced_source": "revision",
+  "parent": "partition_neural",
+  "candidates": [
+    [
+      0.0,
+      "map",
+      0.0
+    ],
+    [
+      0.35,
+      "map",
+      0.0
+    ],
+    [
+      0.35,
+      "span",
+      0.36
+    ],
+    [
+      0.35,
+      "span",
+      0.42
+    ],
+    [
+      0.35,
+      "span",
+      0.48
+    ],
+    [
+      0.75,
+      "map",
+      0.0
+    ],
+    [
+      0.75,
+      "span",
+      0.36
+    ],
+    [
+      0.75,
+      "span",
+      0.42
+    ],
+    [
+      0.75,
+      "span",
+      0.48
+    ],
+    [
+      1.0,
+      "map",
+      0.0
+    ],
+    [
+      1.0,
+      "span",
+      0.36
+    ],
+    [
+      1.0,
+      "span",
+      0.42
+    ],
+    [
+      1.0,
+      "span",
+      0.48
+    ]
+  ],
+  "control": {
+    "0": {
+      "choice.json": "101a5ef77d4a22eed9d1781d0b02fd1990e1d24764329c71222b8ebec4755397",
+      "predictions.npz": "550ce217ecba758c39d91203ff1153dca671819af711450bab18ff3c12780333"
+    },
+    "1": {
+      "choice.json": "72632422874e1949c1b16dbfe124902553f6ce0f97e4df30592f544d3fd32620",
+      "predictions.npz": "48a8612f3e41aa70a86e7ff2eb206fa7a7e7d80c6388d15fecc8626d341887d0"
+    },
+    "2": {
+      "choice.json": "a7dfbd42baa7755cf9c66b87f846b321ed1db61ded39420af8af533298a6f3d5",
+      "predictions.npz": "f631310c7e966d6a06109375d0552cffc659045bca9dc6e3614504a3c4afbbf2"
+    },
+    "3": {
+      "choice.json": "b6c7424156e3359027bb14c8bde722ab42540f30505facb28870db3d0b7e87b5",
+      "predictions.npz": "08f5831691ec4a3f455ac576fbb14d8ad59c4670663c0dd751f6ee571da92c08"
+    }
+  },
+  "pair_protocol_sha256": "bee618505265b90c50459b585bfca0c2f0080c5950b3d71f43c812ab9e30e7af",
+  "baseline_protocol_sha256": "b929914a2b2dc39e40187ee6c8843ff0afab810658160ebc117556d89f391b8d",
+  "code_sha256": "0e7aa580da60182f018bcb22b5587fa5d03de4ca613d43c378c7a4f709f63e3a",
+  "pooling": "Mean of all two-group readers that exclude both the outer group and the scored group.",
+  "selection": "Refit calibration and select the decoder on the outer training works for each fold."
+}

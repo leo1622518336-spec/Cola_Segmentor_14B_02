@@ -1,0 +1,372 @@
+{
+  "src/legacy/phase_12_decision/common.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/common.py",
+    "source_sha256": "89b57e7a349972c3f5ced95fc05d792b44a6946573c27fb75ff1c927c7bf9652",
+    "packaged_sha256": "34de000f1a628b1e2fb1deea2f46cf87342436dae583b79fd487557d0ca5797b"
+  },
+  "src/legacy/phase_12_decision/boundary_projection.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/boundary_projection.py",
+    "source_sha256": "82f3ac8ce96317a41b0929a09c8fb344259bea2d67028cfc7911d8e88b6272d2",
+    "packaged_sha256": "82f3ac8ce96317a41b0929a09c8fb344259bea2d67028cfc7911d8e88b6272d2"
+  },
+  "src/legacy/phase_12_decision/evaluate.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/evaluate.py",
+    "source_sha256": "c50522a7ea1cc96aa683a6c949d546b90d32ab90cb20527f79e6bf48e92edeac",
+    "packaged_sha256": "c50522a7ea1cc96aa683a6c949d546b90d32ab90cb20527f79e6bf48e92edeac"
+  },
+  "src/legacy/phase_12_decision/restorer_signals.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/restorer_signals.py",
+    "source_sha256": "3fe425bdc7142c779cc3697306932d6d01a2be5ae0e5419d1f388af7fec38365",
+    "packaged_sha256": "3fe425bdc7142c779cc3697306932d6d01a2be5ae0e5419d1f388af7fec38365"
+  },
+  "src/legacy/phase_12_decision/predict.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/predict.py",
+    "source_sha256": "bb31591a90b09b538a649110a2484a0d7e457312354345cdba5020af10334733",
+    "packaged_sha256": "c839a8f810a5ca26a1a1e4f530ae079ed98e8e4974113848a81bc5086d763617"
+  },
+  "src/legacy/phase_12_decision/neural_fusion.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/neural_fusion.py",
+    "source_sha256": "d622ee237c842588b8d324f887ddb8c6f8dd16240b94b75a48925581f9b53a38",
+    "packaged_sha256": "d622ee237c842588b8d324f887ddb8c6f8dd16240b94b75a48925581f9b53a38"
+  },
+  "src/legacy/phase_12_decision/coherent_spans.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/coherent_spans.py",
+    "source_sha256": "258a04dddcc31b40e7fdbbc088baebce884ac6daeb841fe3243c91b14462d8fc",
+    "packaged_sha256": "258a04dddcc31b40e7fdbbc088baebce884ac6daeb841fe3243c91b14462d8fc"
+  },
+  "src/legacy/phase_12_decision/joint_evidence.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/joint_evidence.py",
+    "source_sha256": "f6d22d2fbff41a6662467861e51c59f2eeb77c6a9ec81db320c7745730b0c1d6",
+    "packaged_sha256": "f6d22d2fbff41a6662467861e51c59f2eeb77c6a9ec81db320c7745730b0c1d6"
+  },
+  "src/legacy/phase_12_decision/marginal_decode.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/marginal_decode.py",
+    "source_sha256": "837e20566a06fc84338836fb0cd13cf96f714842f787157bcb52e5ae19bdfbf0",
+    "packaged_sha256": "837e20566a06fc84338836fb0cd13cf96f714842f787157bcb52e5ae19bdfbf0"
+  },
+  "src/legacy/phase_12_decision/posterior_model.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/posterior_model.py",
+    "source_sha256": "8b445d7f7082135f55f7005641e0a0df7e72c2160ddb13d78b7b4a5d2bc77311",
+    "packaged_sha256": "8b445d7f7082135f55f7005641e0a0df7e72c2160ddb13d78b7b4a5d2bc77311"
+  },
+  "src/legacy/phase_12_decision/boosted.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/boosted.py",
+    "source_sha256": "0aea52fd023c70a6192d47cbb12a6ac10703f7f3df7f0f5fcbe0f266673ce494",
+    "packaged_sha256": "0aea52fd023c70a6192d47cbb12a6ac10703f7f3df7f0f5fcbe0f266673ce494"
+  },
+  "src/legacy/phase_12_decision/train_spans.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/train_spans.py",
+    "source_sha256": "eafdabf0307311413abadc49b69b05d26280f310a1daec9221a7142eef938d92",
+    "packaged_sha256": "eafdabf0307311413abadc49b69b05d26280f310a1daec9221a7142eef938d92"
+  },
+  "src/legacy/phase_12_decision/combine.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/combine.py",
+    "source_sha256": "12894c518fe6b8fd2c5220e1181cd3342def904919cf69d0f61a231948a0b896",
+    "packaged_sha256": "12894c518fe6b8fd2c5220e1181cd3342def904919cf69d0f61a231948a0b896"
+  },
+  "src/legacy/phase_12_decision/ridge.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/ridge.py",
+    "source_sha256": "040d7820d49ba9c76633bf1293bd0bb99e2da6770e441bb530b72ecf85664a2b",
+    "packaged_sha256": "e07df15c3e4509f2c535abf9873c51331d8d632d12a17431a4e67741533b8142"
+  },
+  "src/legacy/phase_12_decision/parallel_arms.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/parallel_arms.py",
+    "source_sha256": "6e42d078810f9249118a1dd1b1dbc239c81d2f035ce2582b1f55316c8a532f02",
+    "packaged_sha256": "5bf8b1838a6465edd82eb17b75e7801d5c6067707697e59a275b30c5c01def5a"
+  },
+  "src/legacy/phase_12_decision/frame_spans.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/frame_spans.py",
+    "source_sha256": "8eafa8e5f85cb7b1760812837c4f7c9505c5b2c21b1ea213dc0f9a4e1a142e93",
+    "packaged_sha256": "8eafa8e5f85cb7b1760812837c4f7c9505c5b2c21b1ea213dc0f9a4e1a142e93"
+  },
+  "src/legacy/phase_12_decision/ordered_gaps.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/ordered_gaps.py",
+    "source_sha256": "f6fdc1c91776e187d55ebd3a446822fd4094101c5f0637a665c80597019c1538",
+    "packaged_sha256": "606ea679833ff395cd8d1ae7391ec639d45d09f2b01491adc742bcf6dbefc77b"
+  },
+  "src/legacy/phase_12_decision/path_margin.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/path_margin.py",
+    "source_sha256": "c7220108b620e074bb1673cebc5cc515c55d461c8786c93a659e1c1a9a518614",
+    "packaged_sha256": "c7220108b620e074bb1673cebc5cc515c55d461c8786c93a659e1c1a9a518614"
+  },
+  "src/legacy/phase_12_decision/punctuation_adapter.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/punctuation_adapter.py",
+    "source_sha256": "ba8b0198ed3e81a2f9ee26d93f5a83a7757441f89a8474ead1fea5c86014c260",
+    "packaged_sha256": "f891fc998663479df1bcbc89b122dad8b7a534d21db185a33d4a6cbf265b9866"
+  },
+  "src/legacy/phase_12_decision/expert_gaps.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/expert_gaps.py",
+    "source_sha256": "a000222ea1206955fb6fbd642ad76e5d5c4ba8f31f10f963c1543cff972aeea5",
+    "packaged_sha256": "a000222ea1206955fb6fbd642ad76e5d5c4ba8f31f10f963c1543cff972aeea5"
+  },
+  "src/legacy/phase_12_decision/external_intervals.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/external_intervals.py",
+    "source_sha256": "475454e6b34995d14ef3cd5af48f2836b12198ec0df330e1892204fbea559cfb",
+    "packaged_sha256": "475454e6b34995d14ef3cd5af48f2836b12198ec0df330e1892204fbea559cfb"
+  },
+  "src/legacy/phase_12_decision/lexical.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/lexical.py",
+    "source_sha256": "50a32051a7a93458be26f1410a440602a54adaf9de3d7569efff04ec0ad19f60",
+    "packaged_sha256": "4a6a1a086ec6eaa09bdc74d349feff4e5762753803c25bb241d779933f30c78c"
+  },
+  "src/legacy/phase_12_decision/encode.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/encode.py",
+    "source_sha256": "9ea694802b51efa81f128f372f61093745a2a9b7a6a7ee7035015b559dc956ee",
+    "packaged_sha256": "9ea694802b51efa81f128f372f61093745a2a9b7a6a7ee7035015b559dc956ee"
+  },
+  "src/legacy/phase_12_decision/edition.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/edition.py",
+    "source_sha256": "a12ba98484cbb0bdbeb159479e964dd73cd7d933c08d0defe2b4b7b350f7f473",
+    "packaged_sha256": "1d4436be2068fa12162bb041fed5f5802c58e7d642394183e41b85bb430bfa0f"
+  },
+  "src/legacy/phase_12_decision/grammar.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/grammar.py",
+    "source_sha256": "a016597bcab604466f87844ff95f3a46dadc375eb4dd1abd2b83fcafba7c3831",
+    "packaged_sha256": "a016597bcab604466f87844ff95f3a46dadc375eb4dd1abd2b83fcafba7c3831"
+  },
+  "src/legacy/phase_12_decision/span_blend.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/span_blend.py",
+    "source_sha256": "2e3f479b06e2e0dc9babe17f942fe7aaf859849e9f246bb6708e5a2240e402fe",
+    "packaged_sha256": "2e3f479b06e2e0dc9babe17f942fe7aaf859849e9f246bb6708e5a2240e402fe"
+  },
+  "src/legacy/phase_12_decision/manuscript.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/manuscript.py",
+    "source_sha256": "9aa939c3d7165408b5cacbc06cfc2042229d3c5d1bf096dfc3bb9f50277325ad",
+    "packaged_sha256": "89079302cd8479c365192aa28e992a6b046042b31d9e0f3b51b6a1bf62abf8c3"
+  },
+  "src/legacy/phase_12_decision/lamb_transfer.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/lamb_transfer.py",
+    "source_sha256": "afde4d6343d2707770d9a0bc23bf9c7f0879ab29ee1d1a3710a71b704ed90791",
+    "packaged_sha256": "6f2e375246e5d1fd732925808f9925e35259e1fdccad82f29d1defbb9a168b77"
+  },
+  "src/legacy/phase_12_decision/dual_editor.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/dual_editor.py",
+    "source_sha256": "dab12708ab4c84a27866292b8da3584d5df2d9357561696d8c4237a4279d29bb",
+    "packaged_sha256": "c53c0af09a8b212e9f90e3a46e8adc84c54c07a2129e15a0f0585c72ed62d9c7"
+  },
+  "src/legacy/phase_12_decision/mt5_editor.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/mt5_editor.py",
+    "source_sha256": "383cf615b7d5b441fb486c3b154352a8a410c5c8867b1f1dac89db86254307d1",
+    "packaged_sha256": "c18ac7a0a11dec319744cb617913b1ef1116931323a3a99571e6c3ffd8ad2660"
+  },
+  "src/legacy/phase_12_decision/mt5_pauses.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/mt5_pauses.py",
+    "source_sha256": "0c0715105caecd9a8b0f7d3c83b388ec67542682b2ce940f05523d3b74412cd8",
+    "packaged_sha256": "7a55732759da0996aba6e7e31286c83d32bf7994778ab94a04737a04f5196607"
+  },
+  "src/legacy/phase_12_decision/lora.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/decoder_adapter.py",
+    "source_sha256": "d64a9b545867dff269fdf22c32ab3d394f36d627b37864da0a7a5f18ea9a7a0d",
+    "packaged_sha256": "3c8d70f11645aa9b92aea17b6e2d7b0f023fd610d32c28482330588c456042f0"
+  },
+  "src/legacy/phase_12_decision/reader_words.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/example_pauses.py",
+    "source_sha256": "f1fde43e294b462b084b967ad2a750f9847a6b1f4fca65c45c0a926ae217741c",
+    "packaged_sha256": "ae29ea2d45fb8108c3db180364a12671a33b924e8466edf4749cc2d06f6a2505"
+  },
+  "src/legacy/phase_12_decision/qwen_scoring.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/revision_pauses.py",
+    "source_sha256": "7b5ebebc1e11e2315dee34f15d9edafcd135e250584fedd9399178ebb4850d14",
+    "packaged_sha256": "8c660d9ccea412457a695b8b5e002326bde7a2bd85e38fe0e9ad21e68328342f"
+  },
+  "src/legacy/phase_12_decision/mT5_pool.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/mt5_editor.py",
+    "source_sha256": "383cf615b7d5b441fb486c3b154352a8a410c5c8867b1f1dac89db86254307d1",
+    "packaged_sha256": "609cc2fb20402989fbc734073f231d0ec8ba8b616d85c36d0b497be959d2bed4"
+  },
+  "src/legacy/phase_12_decision/qwen_source.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_decision/instruct_pauses.py",
+    "source_sha256": "712d9557c71f03411bb605314b6da640e87d886a2f169d7487d9627ebd301673",
+    "packaged_sha256": "e1c1ffd0c2ae97b1eefecf9db3169dc6ede420825e2f306c146acaa0f9c45983"
+  },
+  "src/legacy/phase_12_context/dual_editor_resume39070/resume_core.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/dual_editor_resume39070/resume_core.py",
+    "source_sha256": "fd7cf1041e889630edc37ec28af6b7da25a9a511ac4ec088754fd0a456e45eba",
+    "packaged_sha256": "fd7cf1041e889630edc37ec28af6b7da25a9a511ac4ec088754fd0a456e45eba"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/paths_local.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/paths_local.py",
+    "source_sha256": "5df9f11de39e10c330d4ee3dca16cf519f4ea93e327b4dea0a2e6185bebfc820",
+    "packaged_sha256": "241a6a10a6d6e553a5a17270e68d9085ee3d54095b483a8de6d1020200fcb672"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/lattice.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/lattice.py",
+    "source_sha256": "091c81d371f1eee36fbd29aa25d8dbadf00265aab886d8fed6faebd73d683fc6",
+    "packaged_sha256": "091c81d371f1eee36fbd29aa25d8dbadf00265aab886d8fed6faebd73d683fc6"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/network.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/network.py",
+    "source_sha256": "86585d68eff8fb3c39587beaec8bf539452665d25933dfcc0a9eacaf80e07b78",
+    "packaged_sha256": "86585d68eff8fb3c39587beaec8bf539452665d25933dfcc0a9eacaf80e07b78"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/raw_spans.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/raw_spans.py",
+    "source_sha256": "f2c443c0bdf1909922996a41e0332dd1cf1e7971a19a94bcf96cb36da02d59f8",
+    "packaged_sha256": "28d4427da16d0c69d5bd172f588eb6b62fc145d691c453f5e6cd3feea2da2604"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/representations.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/representations.py",
+    "source_sha256": "b65c068bade82d201aa81dc43315169060fc4ac211e5245483392d98b6ba0f8d",
+    "packaged_sha256": "f7d91546bf175988fc933b16079dbddcfaedb40e7a71ecbb46165e8b59c7e8fe"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/selection.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/selection.py",
+    "source_sha256": "397328217e5de95a38fec9dd220a616db26a8a295f17ad6a0a1ca560fc9f2b38",
+    "packaged_sha256": "397328217e5de95a38fec9dd220a616db26a8a295f17ad6a0a1ca560fc9f2b38"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/train.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/train.py",
+    "source_sha256": "ca0d892ed31f01bdeee3f0dff36bc11da4accda1f08664e27d3e31dc3465aa4f",
+    "packaged_sha256": "ca0d892ed31f01bdeee3f0dff36bc11da4accda1f08664e27d3e31dc3465aa4f"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/incumbent.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/incumbent.py",
+    "source_sha256": "a5282bce5f24cdbfddb322f70a68b0434846d2e279aed574d2e588c22b88d3f4",
+    "packaged_sha256": "a5282bce5f24cdbfddb322f70a68b0434846d2e279aed574d2e588c22b88d3f4"
+  },
+  "src/legacy/phase_12_context/multiencoder_spans/refit.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/multiencoder_spans/refit.py",
+    "source_sha256": "785a7501b46f49cdfe49b98054fb62f29a327223bb49ca8710271990e76786a9",
+    "packaged_sha256": "785a7501b46f49cdfe49b98054fb62f29a327223bb49ca8710271990e76786a9"
+  },
+  "src/legacy/phase_12_context/discut_transfer/paths_discut.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/discut_transfer/paths_discut.py",
+    "source_sha256": "f88edbac836e20098b4d8f2bcd0117e4a5179faf5c4033c63cf0985962d2b887",
+    "packaged_sha256": "f74728b43d15ab739653bcdbb4522e5df618ca866e87798fffd93aa91599ee6a"
+  },
+  "src/legacy/phase_12_context/discut_transfer/model_discut.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/discut_transfer/model_discut.py",
+    "source_sha256": "599f89f3762bade36f35c4b5ca7a7825ee64dce3541aa71799a87d1e2211891e",
+    "packaged_sha256": "599f89f3762bade36f35c4b5ca7a7825ee64dce3541aa71799a87d1e2211891e"
+  },
+  "src/legacy/phase_12_context/discut_transfer/data_discut.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/discut_transfer/data_discut.py",
+    "source_sha256": "449d6903c00fbd8eeec351ca605da09a6028527774594033aa6f631f8300e32e",
+    "packaged_sha256": "449d6903c00fbd8eeec351ca605da09a6028527774594033aa6f631f8300e32e"
+  },
+  "src/legacy/phase_12_context/discut_transfer/experiment.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/discut_transfer/experiment.py",
+    "source_sha256": "1ec1071668487aad7c42e780a737d5a15a1e9fe99ddcac7f89da6501b820c4bf",
+    "packaged_sha256": "1ec1071668487aad7c42e780a737d5a15a1e9fe99ddcac7f89da6501b820c4bf"
+  },
+  "src/legacy/phase_12_context/translation/common_trans.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/translation/common_trans.py",
+    "source_sha256": "9bbe57781443e8d8fc754f3cd39574e3002b42690f61898154474afbb26a04c0",
+    "packaged_sha256": "9b2a6e50d5cd83c36968e2bf517352a054649d6b5ab0ad42832cb960acb090fe"
+  },
+  "src/legacy/phase_12_context/translation/align.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/translation/align.py",
+    "source_sha256": "84ae4f9a30bced005a3fafed001be74e84439582ea38fb645e8b73951142e61b",
+    "packaged_sha256": "84ae4f9a30bced005a3fafed001be74e84439582ea38fb645e8b73951142e61b"
+  },
+  "src/legacy/phase_12_context/translation/retrieval.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/translation/retrieval.py",
+    "source_sha256": "9fbe9d323c5810a83b44ff4b448d0286e1ba2da986e2f257fae16d67b07bfbe4",
+    "packaged_sha256": "9fbe9d323c5810a83b44ff4b448d0286e1ba2da986e2f257fae16d67b07bfbe4"
+  },
+  "src/legacy/phase_12_context/translation/english_text.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/translation/english_text.py",
+    "source_sha256": "fa97114f2e53e05e251e33387f9b3a079ffdca605d167e01a16398ad37b149b3",
+    "packaged_sha256": "fa97114f2e53e05e251e33387f9b3a079ffdca605d167e01a16398ad37b149b3"
+  },
+  "src/legacy/phase_12_context/translation/lexicon.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/translation/lexicon.py",
+    "source_sha256": "68e2b0f49af655b355f2599844a30e454658a962dfef4aa630c5c38148e4abe7",
+    "packaged_sha256": "7a1719b0fc47b53ce78099ce685af44b2d109c4ee580c16be671de39dcc5dc64"
+  },
+  "src/legacy/phase_12_context/translation/translation_model.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_context/translation/translation_model.py",
+    "source_sha256": "d4099e4ac877b4523d576f2a89169d319606db232a51314eb2de06d63e43d591",
+    "packaged_sha256": "253a859ece6e69834020ac1130d1277fc26899a96d46ff3a66e4b987d893573f"
+  },
+  "src/legacy/phase_12_prosody/sources.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_prosody/sources.py",
+    "source_sha256": "32b47cb244b915e64ce973669028aa85eebfb30d06560ed336dcd38f09059f0b",
+    "packaged_sha256": "f2b67f825afbe3da13d627bb8e8ef6a38120ac207ba3eeae9b98a11cc03839ea"
+  },
+  "src/legacy/phase_12_prosody/syntax.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_prosody/syntax.py",
+    "source_sha256": "c4b698560175dc39a9195afa892a5186be0cd4b4c1d2bede821b74d80d898567",
+    "packaged_sha256": "7af8a4fb563b1f5c0864175d1756b7f033098a76ec65758e4cd1aeef91045594"
+  },
+  "src/legacy/phase_12_prosody/fetch_parser.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_prosody/fetch_parser.py",
+    "source_sha256": "075954212b5962bf1810fbee49c03bc858f71fb7afafae78712f07afc8f9f7b3",
+    "packaged_sha256": "44a68dee877bf52d67fd1b4f51ecc920c53442e8a3ac3b2b70dafe2cbaab95aa"
+  },
+  "src/legacy/phase_12_prosody/spans.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_prosody/spans.py",
+    "source_sha256": "ae84a5af3c8a983b4075309fbc8a7ef25881e786fc77fd1ce199a8837585e731",
+    "packaged_sha256": "7d6231c1c26481dfb1088e3a46a1ff9d439a1f07073f8deb14c71645984540c1"
+  },
+  "src/legacy/phase_12_prosody/punct_corpus.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_prosody/punct_corpus.py",
+    "source_sha256": "08a1e4a62a4b694a21990ccf5b9332f3a0e347162b534d12ce4e287bdf4b51cd",
+    "packaged_sha256": "4b63af83d621e0932c86372f460be537257e08b1a32751a4a1c78b9fbb5ee04c"
+  },
+  "src/legacy/phase_12_prosody/punct_model.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_prosody/punct_model.py",
+    "source_sha256": "b2610604c1ee6464aad7452aff0abc640dfb2f01271bf330472d8989550ff0dc",
+    "packaged_sha256": "b2610604c1ee6464aad7452aff0abc640dfb2f01271bf330472d8989550ff0dc"
+  },
+  "src/legacy/phase_12_prosody/punct_text.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_prosody/punct_text.py",
+    "source_sha256": "a331102ba4f4eedeabf13e7fe3e0512f556c173c62262829e61051f89321e4ae",
+    "packaged_sha256": "a331102ba4f4eedeabf13e7fe3e0512f556c173c62262829e61051f89321e4ae"
+  },
+  "src/legacy/phase_12_prosody/editions/fell_lookup.py": {
+    "source": "Cola divider/5_working procedures in process/phase_12_prosody/editions/fell_lookup.py",
+    "source_sha256": "879efc9948d1a670999f705085f8079eb0d004d7ffd8dc74a961c34af465ed42",
+    "packaged_sha256": "ee18e7e974ca0ab57a31a280b358c46fbc5980c39f8e1e0af67bd4a3c0b73cc8"
+  },
+  "src/legacy/phase_1/trainer/bert_layer.py": {
+    "source": "Cola divider/5_working procedures in process/phase_1/trainer/bert_layer.py",
+    "source_sha256": "d2f99fcd8528b50aac7b4041054e371b60b7f6a4e5074ba0d0e87730863cbc0e",
+    "packaged_sha256": "d2f99fcd8528b50aac7b4041054e371b60b7f6a4e5074ba0d0e87730863cbc0e"
+  },
+  "src/legacy/phase_1/trainer/syntax_layer.py": {
+    "source": "Cola divider/5_working procedures in process/phase_1/trainer/syntax_layer.py",
+    "source_sha256": "63ba68d5f3281c77b897dc686b4ccadc762d4612d3c174bf4e225bed0ae8ee22",
+    "packaged_sha256": "63ba68d5f3281c77b897dc686b4ccadc762d4612d3c174bf4e225bed0ae8ee22"
+  },
+  "src/legacy/phase_1/trainer/linear_heads.py": {
+    "source": "Cola divider/5_working procedures in process/phase_1/trainer/linear_heads.py",
+    "source_sha256": "02f1f9fd61789eb9562c05601a494e2873b38a7d33e88674b070cc5dfd86c564",
+    "packaged_sha256": "02f1f9fd61789eb9562c05601a494e2873b38a7d33e88674b070cc5dfd86c564"
+  },
+  "src/legacy/phase_1/trainer/phase1_data.py": {
+    "source": "Cola divider/5_working procedures in process/phase_1/trainer/phase1_data.py",
+    "source_sha256": "2a027748a6453ac5c9bb3c281afdfcf08c5e31ff7959b837a388b1481b148f1c",
+    "packaged_sha256": "0e42b89c2b60bdbeb9a9b35752133d4711bd93f92648bf95b56f7ee06731e6a7"
+  },
+  "src/legacy/phase_11_small_model_colometry/prose.py": {
+    "source": "Cola divider/5_working procedures in process/phase_11_small_model_colometry/prose.py",
+    "source_sha256": "10f58d23a00d1072c155fa5494fa67f5157d4f66d098f9f08af96a04174151ec",
+    "packaged_sha256": "10f58d23a00d1072c155fa5494fa67f5157d4f66d098f9f08af96a04174151ec"
+  },
+  "src/legacy/phase_11_small_model_colometry/axis.py": {
+    "source": "Cola divider/5_working procedures in process/phase_11_small_model_colometry/axis.py",
+    "source_sha256": "323ea603337e7c281115daeced01dfd202b447d466c837a143a98141be23dbb0",
+    "packaged_sha256": "323ea603337e7c281115daeced01dfd202b447d466c837a143a98141be23dbb0"
+  },
+  "src/legacy/phase_2_local/c/components.py": {
+    "source": "Cola divider/5_working procedures in process/phase_2_local/c/components.py",
+    "source_sha256": "d13f3ad202191f8e68ef970b5227df1f3f781177c23483ec5bfd1e4c63d42d7e",
+    "packaged_sha256": "d13f3ad202191f8e68ef970b5227df1f3f781177c23483ec5bfd1e4c63d42d7e"
+  },
+  "src/legacy/workbench/rhythm_groth.py": {
+    "source": "rhythm_groth.py",
+    "source_sha256": "c8b2ba3faebd309bbfc6c9e2a833b7af0e47fb2cd5ad8794f8adce64d2953d0b",
+    "packaged_sha256": "c8b2ba3faebd309bbfc6c9e2a833b7af0e47fb2cd5ad8794f8adce64d2953d0b"
+  },
+  "src/legacy/workbench/scripts/annotate_rhythm_pilot.py": {
+    "source": "scripts/annotate_rhythm_pilot.py",
+    "source_sha256": "7fef82ae27f45e6dab30fc52433ea61d57e7cc3467d82c5bb6f03a6207b09c9d",
+    "packaged_sha256": "7fef82ae27f45e6dab30fc52433ea61d57e7cc3467d82c5bb6f03a6207b09c9d"
+  },
+  "src/legacy/phase_1/trainer/features.py": {
+    "source": "Cola divider/5_working procedures in process/phase_1/trainer/features.py",
+    "source_sha256": "df70eeeb6c0c3d3120a5c60a98cac762f3aa8a0e9ef21ef2760b35e078a86ba2",
+    "packaged_sha256": "df70eeeb6c0c3d3120a5c60a98cac762f3aa8a0e9ef21ef2760b35e078a86ba2"
+  }
+}

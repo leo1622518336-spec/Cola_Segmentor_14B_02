@@ -1,0 +1,35 @@
+{
+  "groups": [
+    1
+  ],
+  "weights": "7023baf195f2e627518463f8475a3c3c021bf99ccc8b6156c4e2b8da07e39329",
+  "source": "6349b629d89d2634a4794f360db0aa6ff0254e67f1b80fb6cfdae642e38a49ff",
+  "loss": [
+    0.21189027358651938,
+    0.15189328691756376,
+    0.13046810168213477
+  ],
+  "known": 17053,
+  "training_works": [
+    "dominica",
+    "epistula02",
+    "epistula07",
+    "epistula12",
+    "epistula16",
+    "epistula20",
+    "epistula28",
+    "epistula34",
+    "epistula39",
+    "epistula44",
+    "epistula48",
+    "epistula55",
+    "epistula60",
+    "epistula65",
+    "epistula71",
+    "epistula80",
+    "fortunatum",
+    "patientiae"
+  ],
+  "sentences": 761,
+  "epochs": 3
+}

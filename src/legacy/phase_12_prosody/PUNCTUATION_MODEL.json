@@ -1,0 +1,8 @@
+{
+  "features": "Only normalized lowercase word forms, hashed prefixes and suffixes, and word length. Punctuation, case, manuscript or edition identification, author, position in the evaluation source and native labels are not features.",
+  "external_training": "Train a local dilated convolutional sequence model to distinguish join, comma and stronger editorial punctuation. Use the external author holdout for checkpoint selection by token-weighted cross-entropy. Whole eligible windows have fixed word context, without punctuation tokens.",
+  "encoding": {"vocabulary":40000,"minimum_frequency":3,"center_gaps":96,"context_words":16,"channels":56,"dilations":[1,2,4,8]},
+  "optimization": {"seed":12851,"batch":48,"maximum_epochs":5,"patience":2,"lr":0.0015,"weight_decay":0.008,"clip":3.0},
+  "integration": "Add the two external log odds versus join to the seven original grammar_spans gap-head columns. Refit only the same regularized fold-local native gap calibration. Preserve each grammar_spans fold's original unary span model, mixture and cost. Report a bitwise original seven-column control and the single nine-column candidate. Inner two-group calibrations see only single-group base heads, outer three-group calibrations see only two-group base heads.",
+  "target": "Unweighted per-work full-colon F1 in the frozen 71-work protocol, independently recounted after writing all predictions. Export full four-fold sheets and a text-only application."
+}

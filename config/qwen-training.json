@@ -1,0 +1,138 @@
+{
+  "schema": "original_dual_editor_resumable_v2_deterministic_runtime",
+  "scope": "Original training mathematics, labels, folds, seeds, batch order, 15 fits and 28 exports; explicit deterministic numerical-runtime change from the former defaults",
+  "keys": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "01",
+    "02",
+    "03",
+    "12",
+    "13",
+    "23",
+    "012",
+    "013",
+    "023",
+    "123",
+    "0123"
+  ],
+  "settings": {
+    "epochs": 3,
+    "lr": 9e-05,
+    "weight_decay": 0.025,
+    "token_budget": 650,
+    "seed_base": 8619,
+    "draft_probability": 0.6,
+    "gold_probability": 0.73,
+    "flip_probability": 0.04,
+    "positive_printed_weight": 1.15,
+    "positive_unprinted_weight": 1.65,
+    "other_weight": 1.0,
+    "clip_norm": 1.0,
+    "inference_passes": 3,
+    "inference_token_budget": 1550
+  },
+  "original_files": {
+    "5_working procedures in process/phase_12_decision/common.py": "89b57e7a349972c3f5ced95fc05d792b44a6946573c27fb75ff1c927c7bf9652",
+    "5_working procedures in process/phase_12_decision/decoder_adapter.py": "d64a9b545867dff269fdf22c32ab3d394f36d627b37864da0a7a5f18ea9a7a0d",
+    "5_working procedures in process/phase_12_decision/decoder_features.py": "58caf5f69d78730049ad7d6794c373f2e2d55633fda0517f8ffd5fcc9ec1cc84",
+    "5_working procedures in process/phase_12_decision/decoder_source.py": "07e9d5337fb3906f693ce72741872701b173f4fb43100e1b3ba3ec9dde8f76a2",
+    "5_working procedures in process/phase_12_decision/decoder_spans.py": "65f5c802691fa719f400d42493895e2bb6a844dcc8c2500ac3e93516577389f1",
+    "5_working procedures in process/phase_12_decision/dual_editor.py": "dab12708ab4c84a27866292b8da3584d5df2d9357561696d8c4237a4279d29bb",
+    "5_working procedures in process/phase_12_decision/evaluate.py": "c50522a7ea1cc96aa683a6c949d546b90d32ab90cb20527f79e6bf48e92edeac",
+    "5_working procedures in process/phase_12_decision/example_pauses.py": "f1fde43e294b462b084b967ad2a750f9847a6b1f4fca65c45c0a926ae217741c",
+    "5_working procedures in process/phase_12_decision/instruct_pauses.py": "712d9557c71f03411bb605314b6da640e87d886a2f169d7487d9627ebd301673",
+    "5_working procedures in process/phase_12_decision/instruct_source.py": "f4573eb5837f9abffe0d5df66e5e6bd931fa0672a4ad6bc1fde82e9c55182092",
+    "5_working procedures in process/phase_12_decision/mt5_editor.py": "383cf615b7d5b441fb486c3b154352a8a410c5c8867b1f1dac89db86254307d1",
+    "5_working procedures in process/phase_12_decision/mt5_pauses.py": "0c0715105caecd9a8b0f7d3c83b388ec67542682b2ce940f05523d3b74412cd8",
+    "5_working procedures in process/phase_12_decision/mt5_source.py": "2182d51855af20ee3734c138f42197d884f5b314f79dcf9a00e9ee4831a1d43b",
+    "5_working procedures in process/phase_12_decision/revision_pauses.py": "7b5ebebc1e11e2315dee34f15d9edafcd135e250584fedd9399178ebb4850d14",
+    "4_training data/phase_11_small_model_colometry/hartel.jsonl": "aec0cd6577f5868ae127f58fc0074bcdc794c1ef016ab79aead90af7605e2748",
+    "4_training data/phase_11_small_model_colometry/answers.jsonl": "fa91daaaab75ef8a0455d584014af0d5f9afbb3dec45f2fa63e7dac95294d9b3"
+  },
+  "feasibility_audit_sha256": "45f7dfd401878112615c2107b8e1b5652e55c8949a21b0c507f29155a334460c",
+  "source_manifest_sha256": "ab37b48838aec8fa72a3f59cc2dc02ffe26080488672f756cba324bdaddf2a04",
+  "source_revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "numpy": "2.2.6",
+    "transformers": "4.57.3",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "filelock": "3.18.0"
+  },
+  "checkpoint": {
+    "every_updates": 25,
+    "also": "each epoch plan and completed epoch",
+    "retained": "only current fit",
+    "state": [
+      "trainable parameters",
+      "parameter gradients",
+      "AdamW",
+      "numpy Generator",
+      "torch CPU RNG",
+      "all CUDA RNGs",
+      "epoch",
+      "next batch index",
+      "exact batch plans",
+      "loss sum",
+      "known label count",
+      "completed history",
+      "run identity"
+    ],
+    "uncommitted_updates": "replayed from last committed checkpoint",
+    "identity_mismatch": "reject before restoring tensors",
+    "snapshot_argument_immutable": true
+  },
+  "pilot": {
+    "required_cases": [
+      "exact key1 epoch1 batch239 draft, rows5014, B2x839",
+      "longest all-cut forward/backward/Adam, B2x969",
+      "all-cut inference bound B20x155",
+      "original three-pass inference on unchanged batch",
+      "CUDA repeat-after-restore exact state check"
+    ],
+    "minimum_free_margin_bytes": 536870912,
+    "optimizer_updates": "discarded; never write production weights",
+    "gpu_start": "only explicit root scheduling; no controller or auto-start",
+    "no_tolerance_relaxation": true
+  },
+  "outputs": {
+    "adapter": "original 3_models/phase_12_decision/dual_editor/train_KEY/adapter.pt tensor mapping",
+    "training": "original training.json fields unchanged",
+    "held": "original export() full held npz; no chunking"
+  },
+  "initial_existing_fits": 0,
+  "numeric_runtime": {
+    "environment": {
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+    },
+    "backend_flags": {
+      "default_dtype": "torch.float32",
+      "deterministic": true,
+      "deterministic_warn_only": false,
+      "matmul_tf32": false,
+      "fp16_reduced": true,
+      "bf16_reduced": true,
+      "cudnn_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "flash_sdp": true,
+      "math_sdp": true,
+      "efficient_sdp": true,
+      "cudnn_sdp": true,
+      "fill_uninitialized_memory": true
+    },
+    "prior_defaults": {
+      "CUBLAS_WORKSPACE_CONFIG": "",
+      "torch_deterministic_algorithms": false
+    },
+    "explicit_change_from_prior_numeric_backend": true,
+    "original_default_floating_point_trajectory_preserved": false,
+    "configuration_evidence_sha256": "090ff37c3fefa8227918146384b34d8de26a2128da9a4422bda538997761d35d",
+    "unavailable_deterministic_operation": "raise; no warning-only or tolerance fallback"
+  }
+}

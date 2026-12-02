@@ -1,0 +1,35 @@
+{
+  "groups": [
+    0
+  ],
+  "weights": "97b8b17fbcfafa9ff76fdd39e0ede5401fd2c33783be302412eb50be6db25772",
+  "source": "6349b629d89d2634a4794f360db0aa6ff0254e67f1b80fb6cfdae642e38a49ff",
+  "loss": [
+    0.20274572410482586,
+    0.13730012123678634,
+    0.11581859960790677
+  ],
+  "known": 23296,
+  "training_works": [
+    "demetrianum",
+    "epistula01",
+    "epistula06",
+    "epistula11",
+    "epistula15",
+    "epistula19",
+    "epistula27",
+    "epistula33",
+    "epistula38",
+    "epistula43",
+    "epistula47",
+    "epistula54",
+    "epistula59",
+    "epistula63",
+    "epistula69",
+    "epistula76",
+    "lapsis",
+    "opere"
+  ],
+  "sentences": 1091,
+  "epochs": 3
+}

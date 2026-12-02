@@ -1,0 +1,34 @@
+{
+  "groups": [
+    3
+  ],
+  "weights": "53078dad992bb2ad115fda2fdaa4bf22ba3dc37e635b3b1fd3624abfaae2c516",
+  "source": "6349b629d89d2634a4794f360db0aa6ff0254e67f1b80fb6cfdae642e38a49ff",
+  "loss": [
+    0.21373730038118668,
+    0.14341220665080182,
+    0.11657375348569178
+  ],
+  "known": 15112,
+  "training_works": [
+    "epistula05",
+    "epistula10",
+    "epistula14",
+    "epistula18",
+    "epistula26",
+    "epistula32",
+    "epistula37",
+    "epistula41",
+    "epistula46",
+    "epistula52",
+    "epistula58",
+    "epistula62",
+    "epistula68",
+    "epistula74",
+    "habitu",
+    "mortalitate",
+    "zelo"
+  ],
+  "sentences": 690,
+  "epochs": 3
+}

@@ -1,0 +1,350 @@
+{
+  "assets/phase_12_decision/qwen3_14b/LICENSE": {
+    "bytes": 11343,
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/LICENSE"
+  },
+  "assets/phase_12_decision/qwen3_14b/config.json": {
+    "bytes": 728,
+    "sha256": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/config.json"
+  },
+  "assets/phase_12_decision/qwen3_14b/generation_config.json": {
+    "bytes": 239,
+    "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/generation_config.json"
+  },
+  "assets/phase_12_decision/qwen3_14b/merges.txt": {
+    "bytes": 1671853,
+    "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/merges.txt"
+  },
+  "assets/phase_12_decision/qwen3_14b/model-00001-of-00008.safetensors": {
+    "bytes": 3841788544,
+    "sha256": "e942bdbdf08857d16a8fef7d1dae9fceabeb4e84def6043485fe2f6f085dab0e",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model-00001-of-00008.safetensors"
+  },
+  "assets/phase_12_decision/qwen3_14b/model-00002-of-00008.safetensors": {
+    "bytes": 3963750816,
+    "sha256": "f7c9c6eee628f5ad831d2d1d292e120505e5fcadeb38f88b4d3c4cb86306ccf9",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model-00002-of-00008.safetensors"
+  },
+  "assets/phase_12_decision/qwen3_14b/model-00003-of-00008.safetensors": {
+    "bytes": 3963750880,
+    "sha256": "dfb8c5df9404b41ad6ae74e8b6b367135f017b4467b884cf71b17c71954f18a9",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model-00003-of-00008.safetensors"
+  },
+  "assets/phase_12_decision/qwen3_14b/model-00004-of-00008.safetensors": {
+    "bytes": 3963750880,
+    "sha256": "eab286fec759e3e59ab228621aefa0fef14ed56039e06f959e67257d5af7604d",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model-00004-of-00008.safetensors"
+  },
+  "assets/phase_12_decision/qwen3_14b/model-00005-of-00008.safetensors": {
+    "bytes": 3963750880,
+    "sha256": "97f0dc2992e59da95c466eff6f4fd0c8335843bbc36ed5c913a6f5150748c0e6",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model-00005-of-00008.safetensors"
+  },
+  "assets/phase_12_decision/qwen3_14b/model-00006-of-00008.safetensors": {
+    "bytes": 3963750880,
+    "sha256": "9e8e76a013cd5e253865b792991e0b410f869b136b3c500079b531b09198e99e",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model-00006-of-00008.safetensors"
+  },
+  "assets/phase_12_decision/qwen3_14b/model-00007-of-00008.safetensors": {
+    "bytes": 3963750880,
+    "sha256": "0aee70ee6e91dc00d818804fb47f124d13ee4ad5b4a64553e09dbf9391cd5750",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model-00007-of-00008.safetensors"
+  },
+  "assets/phase_12_decision/qwen3_14b/model-00008-of-00008.safetensors": {
+    "bytes": 1912371880,
+    "sha256": "0d6b92296e326d39bbbaeb32c3ec454ac606da843d4c8ffa8edf010b62b8c9e0",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model-00008-of-00008.safetensors"
+  },
+  "assets/phase_12_decision/qwen3_14b/model.safetensors.index.json": {
+    "bytes": 36514,
+    "sha256": "62d7ad35757bae5e7baa452cb1483178b7daa50e869e923226b8da10871f7ebc",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/model.safetensors.index.json"
+  },
+  "assets/phase_12_decision/qwen3_14b/tokenizer.json": {
+    "bytes": 11422654,
+    "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/tokenizer.json"
+  },
+  "assets/phase_12_decision/qwen3_14b/tokenizer_config.json": {
+    "bytes": 9732,
+    "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/tokenizer_config.json"
+  },
+  "assets/phase_12_decision/qwen3_14b/vocab.json": {
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "profile": "qwen",
+    "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/vocab.json"
+  },
+  "assets/phase_12_decision/mt5_latin/generation_config.json": {
+    "bytes": 152,
+    "sha256": "5fe8c84dbc070efe464cd080ef062fa6768c9f0be5da78fe7d0f49c4c4821de8",
+    "profile": "mt5",
+    "url": "https://huggingface.co/mschonhardt/mt5-latin-punctuator-large/resolve/6ae1fb5182c9a9406f4d5a1c40356cdb0419763d/generation_config.json"
+  },
+  "assets/phase_12_decision/mt5_latin/special_tokens_map.json": {
+    "bytes": 416,
+    "sha256": "80f4c6c5cf3867d7669ff8aa8f6aebb8a7499322e62d7faae06262d6014edd61",
+    "profile": "mt5",
+    "url": "https://huggingface.co/mschonhardt/mt5-latin-punctuator-large/resolve/6ae1fb5182c9a9406f4d5a1c40356cdb0419763d/special_tokens_map.json"
+  },
+  "assets/phase_12_decision/mt5_latin/config.json": {
+    "bytes": 784,
+    "sha256": "88c30fda19f848940b6644ce1d5aea7644f620ec845b628838be84ef6afbec9c",
+    "profile": "mt5",
+    "url": "https://huggingface.co/mschonhardt/mt5-latin-punctuator-large/resolve/6ae1fb5182c9a9406f4d5a1c40356cdb0419763d/config.json"
+  },
+  "assets/phase_12_decision/mt5_latin/tokenizer_config.json": {
+    "bytes": 892,
+    "sha256": "e0e0bcf80193a9d8c0b24f54db22f4eb70c9b013586c22910782582016a29e5a",
+    "profile": "mt5",
+    "url": "https://huggingface.co/mschonhardt/mt5-latin-punctuator-large/resolve/6ae1fb5182c9a9406f4d5a1c40356cdb0419763d/tokenizer_config.json"
+  },
+  "assets/phase_12_decision/mt5_latin/spiece.model": {
+    "bytes": 4309802,
+    "sha256": "ef78f86560d809067d12bac6c09f19a462cb3af3f54d2b8acbba26e1433125d6",
+    "profile": "mt5",
+    "url": "https://huggingface.co/mschonhardt/mt5-latin-punctuator-large/resolve/6ae1fb5182c9a9406f4d5a1c40356cdb0419763d/spiece.model"
+  },
+  "assets/phase_12_decision/mt5_latin/model.safetensors": {
+    "bytes": 4918393736,
+    "sha256": "b705a9a1866adee4c6cfb64188963ce71d95beca0efed65dc0d0b4188e1f61fa",
+    "profile": "mt5",
+    "url": "https://huggingface.co/mschonhardt/mt5-latin-punctuator-large/resolve/6ae1fb5182c9a9406f4d5a1c40356cdb0419763d/model.safetensors"
+  },
+  "assets/phase_12_decision/discut/config.json": {
+    "bytes": 887,
+    "sha256": "a253066f58dff3786185f3c3265c10328f0814e2c86decf7a5ada2a8089c38c7",
+    "profile": "discut",
+    "url": "https://huggingface.co/poyum/test_discut/resolve/dfe6c00d8f7322bc1deb2e58ffe21bfc63f1094f/config.json"
+  },
+  "assets/phase_12_decision/discut/model.safetensors": {
+    "bytes": 2235420048,
+    "sha256": "87cf8e1e5d4a7e4ed1f5d1833753267f808185322609e6d31c4ab88b948c05ae",
+    "profile": "discut",
+    "url": "https://huggingface.co/poyum/test_discut/resolve/dfe6c00d8f7322bc1deb2e58ffe21bfc63f1094f/model.safetensors"
+  },
+  "assets/phase_12_decision/discut/special_tokens_map.json": {
+    "bytes": 964,
+    "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "profile": "discut",
+    "url": "https://huggingface.co/poyum/test_discut/resolve/dfe6c00d8f7322bc1deb2e58ffe21bfc63f1094f/special_tokens_map.json"
+  },
+  "assets/phase_12_decision/discut/tokenizer.json": {
+    "bytes": 17082734,
+    "sha256": "3a56def25aa40facc030ea8b0b87f3688e4b3c39eb8b45d5702b3a1300fe2a20",
+    "profile": "discut",
+    "url": "https://huggingface.co/poyum/test_discut/resolve/dfe6c00d8f7322bc1deb2e58ffe21bfc63f1094f/tokenizer.json"
+  },
+  "assets/phase_12_decision/discut/tokenizer_config.json": {
+    "bytes": 1206,
+    "sha256": "c2b33227de42460379637203b13d00e9ca523b2c258bb5b04442bed317c5133b",
+    "profile": "discut",
+    "url": "https://huggingface.co/poyum/test_discut/resolve/dfe6c00d8f7322bc1deb2e58ffe21bfc63f1094f/tokenizer_config.json"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/config.json": {
+    "bytes": 562,
+    "sha256": "0a8ff8fc4abcfbfc688b1162a996190b341f3e6ff9430ef904c891abc2f0acd2",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/config.json"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/latin.subword.encoder": {
+    "bytes": 287489,
+    "sha256": "cbb5ec9e2157e79c6b023a429382ad38003f5887d6a4ae56c4f78fb47341aedd",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/latin.subword.encoder"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/LICENSE": {
+    "bytes": 1095,
+    "sha256": "632744030a58090ce66ef74f8b9c9a28c8cdcfa122a0040287a4436bda027fe8",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/LICENSE"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/model.safetensors": {
+    "bytes": 447764664,
+    "sha256": "7e7e7e2363bdb5c1f045d600bcc1cc1dc94ced98e67df94e24298398c88c2794",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/model.safetensors"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/README.md": {
+    "bytes": 9814,
+    "sha256": "c067271d453a9f0bbcf3892da4e491fea53907c59b88f5671ba8ddc113f1e702",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/README.md"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/tokenization_latin_bert.py": {
+    "bytes": 12191,
+    "sha256": "605fc558f0c0898c607e2b9117b10de22352f32e16ec86aa204d45fdd6cb29b9",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/tokenization_latin_bert.py"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/tokenization_latin_bert_fast.py": {
+    "bytes": 11464,
+    "sha256": "df5a8350e68f6c89f9d654677f4f743d952f4725b3a3b1a1eb09c1eae6cf06c4",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/tokenization_latin_bert_fast.py"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/tokenizer.json": {
+    "bytes": 739566,
+    "sha256": "1fa6d3ba04a11a00436a9f218ceb23352a92f4e01522a02789b878b5a0820dc9",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/tokenizer.json"
+  },
+  "assets/latin-bert/9059203ef18c6f284ef4524e15e325cfab567472/tokenizer_config.json": {
+    "bytes": 394,
+    "sha256": "65b151e2a3433e826388affc3e9e723121db67cf017ad93bf4fb5b2ff3b22b0f",
+    "profile": "parent",
+    "url": "https://huggingface.co/latincy/latin-bert/resolve/9059203ef18c6f284ef4524e15e325cfab567472/tokenizer_config.json"
+  },
+  "assets/stanza-resources/resources.json": {
+    "bytes": 457371,
+    "sha256": "4e41c1df152146fa26ed0c006a08feea7a60bb3414bb6d57dbda24ad2e3cb99c",
+    "profile": "parent",
+    "url": "https://raw.githubusercontent.com/stanfordnlp/stanza-resources/main/resources_1.14.0.json"
+  },
+  "assets/stanza-resources/la/depparse/proiel_nocharlm.pt": {
+    "bytes": 97085443,
+    "sha256": "760374bcb430693306afc67c3906334cf250b27173c6694ca27ac28a3e14d479",
+    "profile": "parent",
+    "url": "https://huggingface.co/stanfordnlp/stanza-la/resolve/v1.14.0/models/depparse/proiel_nocharlm.pt"
+  },
+  "assets/stanza-resources/la/lemma/proiel_nocharlm.pt": {
+    "bytes": 2353184,
+    "sha256": "5f17894a1d37e9cafba4d7503c25b95e39ba8d07a78a099ea1f82f6e5ee3ab4a",
+    "profile": "parent",
+    "url": "https://huggingface.co/stanfordnlp/stanza-la/resolve/v1.14.0/models/lemma/proiel_nocharlm.pt"
+  },
+  "assets/stanza-resources/la/pos/proiel_nocharlm.pt": {
+    "bytes": 19816191,
+    "sha256": "e2e46986d374a2074c01512bd27186e28d1234663ddff49e163934e46f6feeae",
+    "profile": "parent",
+    "url": "https://huggingface.co/stanfordnlp/stanza-la/resolve/v1.14.0/models/pos/proiel_nocharlm.pt"
+  },
+  "assets/stanza-resources/la/pretrain/conll17.pt": {
+    "bytes": 106974152,
+    "sha256": "48a807cee8e697232f9104aeddfa2a68b557863c9b8d0d72d9370a22d136b22a",
+    "profile": "parent",
+    "url": "https://huggingface.co/stanfordnlp/stanza-la/resolve/v1.14.0/models/pretrain/conll17.pt"
+  },
+  "assets/stanza-resources/la/tokenize/proiel.pt": {
+    "bytes": 638765,
+    "sha256": "9f105f1df25170d9458faa39ce3394a56e14b72ba348b113f2e81f3ace29d20e",
+    "profile": "parent",
+    "url": "https://huggingface.co/stanfordnlp/stanza-la/resolve/v1.14.0/models/tokenize/proiel.pt"
+  },
+  "assets/phase_2_local_c/philberta/config.json": {
+    "bytes": 676,
+    "sha256": "07380a391cdd0b5845cc752c71952f3bb39769102f7058a2fcacca62f808baf3",
+    "profile": "parent",
+    "url": "https://huggingface.co/bowphs/PhilBerta/resolve/acfe65d43b93aeba226528904be120a9d30ef8aa/config.json"
+  },
+  "assets/phase_2_local_c/philberta/tokenizer.json": {
+    "bytes": 3513685,
+    "sha256": "c78914c4653d96af123bb9aa59caed673a825ce781cdcbec5e000004ef041a88",
+    "profile": "parent",
+    "url": "https://huggingface.co/bowphs/PhilBerta/resolve/acfe65d43b93aeba226528904be120a9d30ef8aa/tokenizer.json"
+  },
+  "assets/phase_2_local_c/philberta/tokenizer_config.json": {
+    "bytes": 354,
+    "sha256": "b84161037f09b852514ecec8f9454f4e81aa766b4c931fed78b9babd07fa7db2",
+    "profile": "parent",
+    "url": "https://huggingface.co/bowphs/PhilBerta/resolve/acfe65d43b93aeba226528904be120a9d30ef8aa/tokenizer_config.json"
+  },
+  "assets/phase_2_local_c/philberta/merges.txt": {
+    "bytes": 994212,
+    "sha256": "b6906453058980fa1fedad6b13aa4538c0ecf03dc401667f6377df0f575172c2",
+    "profile": "parent",
+    "url": "https://huggingface.co/bowphs/PhilBerta/resolve/acfe65d43b93aeba226528904be120a9d30ef8aa/merges.txt"
+  },
+  "assets/phase_2_local_c/philberta/vocab.json": {
+    "bytes": 1432052,
+    "sha256": "066f8a80beeacc1fee41fc04f87e5773e27d7762dc45659d3b21773372909314",
+    "profile": "parent",
+    "url": "https://huggingface.co/bowphs/PhilBerta/resolve/acfe65d43b93aeba226528904be120a9d30ef8aa/vocab.json"
+  },
+  "assets/phase_2_local_c/philberta/special_tokens_map.json": {
+    "bytes": 280,
+    "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+    "profile": "parent",
+    "url": "https://huggingface.co/bowphs/PhilBerta/resolve/acfe65d43b93aeba226528904be120a9d30ef8aa/special_tokens_map.json"
+  },
+  "assets/phase_2_local_c/philberta/model.safetensors": {
+    "bytes": 541067016,
+    "sha256": "ee171998a5b5e527f2c8dcd0ae34e1c8a3cf06ab46aaa60e8878caad4ee7113e",
+    "profile": "parent",
+    "url": "https://huggingface.co/bowphs/PhilBerta/resolve/acfe65d43b93aeba226528904be120a9d30ef8aa/model.safetensors"
+  },
+  "assets/phase_8_method_review/LAMB/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/config.json": {
+    "bytes": 1150,
+    "sha256": "ebce43ac17cab74f9097a253579d02561279c25728fdd04c3cd17f9b5f4bd4c3",
+    "profile": "parent",
+    "url": "https://huggingface.co/aimgo/LAMB/resolve/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/config.json"
+  },
+  "assets/phase_8_method_review/LAMB/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/tokenizer.json": {
+    "bytes": 668707,
+    "sha256": "317dd6c87120c24283e1d427bb4286d8ca625bcada3f9bfaedabc6b1bfa75db9",
+    "profile": "parent",
+    "url": "https://huggingface.co/aimgo/LAMB/resolve/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/tokenizer.json"
+  },
+  "assets/phase_8_method_review/LAMB/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/tokenizer_config.json": {
+    "bytes": 1176,
+    "sha256": "6fe3f093ea6472c071dd6581dca2fbdc4a1274ca46a5324b5eeb46013ad365a4",
+    "profile": "parent",
+    "url": "https://huggingface.co/aimgo/LAMB/resolve/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/tokenizer_config.json"
+  },
+  "assets/phase_8_method_review/LAMB/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/special_tokens_map.json": {
+    "bytes": 693,
+    "sha256": "e232f6a2ac8b149dc247c27e30282c42b0b70720a35cc845fa3e791f9ee9da00",
+    "profile": "parent",
+    "url": "https://huggingface.co/aimgo/LAMB/resolve/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/special_tokens_map.json"
+  },
+  "assets/phase_8_method_review/LAMB/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/model.safetensors": {
+    "bytes": 656396936,
+    "sha256": "6aa27a68103fc234d38ec9e0b451d65f8aee0bbe8d59d32b76ee90803d90c9aa",
+    "profile": "parent",
+    "url": "https://huggingface.co/aimgo/LAMB/resolve/b67f4591bd77b45618b5b11fe2a4bb1731c9f716/model.safetensors"
+  },
+  "assets/phase_12_prosody/latin-proiel-ud-2.5-191206.udpipe": {
+    "bytes": 23839923,
+    "sha256": "5ed3f15764b8d1f811528a17498878a50dcc508561753ff06c3dfd0dd6decd69",
+    "profile": "parent",
+    "url": "https://raw.githubusercontent.com/jwijffels/udpipe.models.ud.2.5/17d6bbfb7f138f9ba2cf04692f15d892becf0246/inst/udpipe-ud-2.5-191206/latin-proiel-ud-2.5-191206.udpipe"
+  },
+  "assets/phase_12_prosody/editions/fell1700/A35527.xml": {
+    "bytes": 9134156,
+    "sha256": "469c0509554668eaaea9b4ab1410ddc1615049bb5ac9f079297cdf19c18b7cf2",
+    "profile": "parent",
+    "url": "https://raw.githubusercontent.com/textcreationpartnership/A35527/58dbd9f194bc85349b078ed0f934e237b3d7c629/A35527.xml"
+  },
+  "assets/phase_12_decision/macronizer/macrons.txt.gz": {
+    "bytes": 3992586,
+    "sha256": "114a35485104e38b095e5a4bb862b0a8a62f242867ef28c865bc7bfd30df8b43",
+    "profile": "parent",
+    "url": "https://hellpanderrr.github.io/wiktionary_pron/macronizer/macrons.txt.gz"
+  },
+  "data/local/phase_12_context/translation/english.json": {
+    "bytes": 1317204,
+    "sha256": "ad34a1475934f8c108d459e91b7c198f98172dfd418779a51f15697c69e417c1",
+    "profile": "parent",
+    "recipe": "wallis"
+  }
+}
