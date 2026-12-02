@@ -1,8 +1,6 @@
 # Segmentor_14B_02
 
-Segmentor_14B_02 identifies rhetorical cola in Latin prose. It returns cuts between the original words and preserves their spelling, punctuation and character offsets. This release reproduces the 14B two-stage configuration in Table 1 of Xulin Chen’s DH2027 short-paper proposal, *How Rhythm Tells the Truth? A Cola Segmentor for Cyprianic Latin Prose Based On Fine-Tuned Large Language Models*. Its Phase 12 experiment is `dual_pair_replace_revision_projection`.
-
-For each held-out group, three Qwen3-14B adapters read a draft in forward and reverse word order. The decoder combines their gap scores with a Latin punctuation restorer, a masked mT5 segmentation editor and an epoch-six DisCuT segment-start reader. A span prior incorporates lexical, syntactic, prosodic and editorial evidence. The final decoder scores possible divisions and uses dynamic programming to select a segmentation that covers the sentence. The release contains the four fitted fold configurations.
+Segmentor_14B_02 identifies rhetorical cola in Latin prose. It returns cuts between the original words and preserves their spelling, punctuation and character offsets. For each held-out group, three Qwen3-14B adapters read a draft in forward and reverse word order. The decoder combines their gap scores with a Latin punctuation restorer, a masked mT5 segmentation editor and an epoch-six DisCuT segment-start reader. A span prior incorporates lexical, syntactic, prosodic and editorial evidence. The final decoder scores possible divisions and uses dynamic programming to select a segmentation that covers the sentence. The release contains the four fitted fold configurations.
 
 ## Archived evaluation
 
